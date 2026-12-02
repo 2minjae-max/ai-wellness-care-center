@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T22:59:30.780Z",
+  "generatedAt": "2026-12-02T16:16:20.941Z",
   "batchLog": "Success - Sliced and processed up to 32 Hanwha Insurance active products.",
   "products": {
     "한화 311 간편건강보험(연만기 갱신형) 무배당2604(간편고지형)": {
@@ -14,13 +14,12 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/311_yeon(2604)_03_1.pdf"
       },
       "coreBenefits": [
-        "암, 뇌혈관질환, 허혈성심장질환 등 주요 질병의 진단비와 수술비 보장",
-        "상해 및 질병으로 인한 입원비 및 통원비 보장",
-        "최신 암 치료법인 표적항암약물허가치료 및 카티(CAR-T)치료 보장",
-        "일상생활 배상책임 및 다빈치로봇수술비 등 다양한 보장 강화"
+        "암, 뇌혈관질환, 허혈성심장질환 등 주요 질병의 진단 및 치료 보장",
+        "상해/질병 입원비, 간병인 사용 비용 등 실질적인 간병 서비스 지원",
+        "다빈치로봇수술, 표적항암치료 등 최신 암 치료 기법 보장"
       ],
-      "premiumRange": "1만원 ~ 5만원대",
-      "recommendationFactor": "과거 병력이나 나이 제한으로 일반 보험 가입이 어려웠던 유병력자 및 고령자에게 추천",
+      "premiumRange": "1만원대~4만원대 수준(연령 및 가입 담보 구성에 따라 상이)",
+      "recommendationFactor": "과거 병력이나 나이 제한으로 일반 보험 가입이 어려운 유병력자 및 고령자에게 추천",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
@@ -34,16 +33,16 @@
         "질병 80% 이상 후유장해"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타 사항에 따라 보험가입금액이 제한되거나 인수가 불가능할 수 있음.",
-        "일부 담보의 경우 가입 전 건강진단 결과를 요구할 수 있음.",
-        "갱신 시 보험료가 연령 증가 및 기초율 변동에 따라 인상 또는 인하될 수 있음."
+        "피보험자의 직업, 직무, 건강상태에 따라 가입 금액이 제한되거나 인수가 거절될 수 있음.",
+        "일부 담보는 90일 면책기간 및 1년 미만 50% 감액 조건이 적용됨.",
+        "갱신 시 기초율 변동 및 나이 증가로 보험료가 인상 또는 인하될 수 있음."
       ],
       "coverageLimits": {
-        "generalCancer": "최대 5,000만원",
-        "similarCancer": "최대 1,000만원",
-        "cerebrovascular": "최대 2,000만원",
-        "ischemicHeart": "최대 2,000만원",
-        "caregiverExpenses": "일당 최대 7만원"
+        "generalCancer": "1,000만원",
+        "similarCancer": "1,000만원",
+        "cerebrovascular": "1,000만원",
+        "ischemicHeart": "1,000만원",
+        "caregiverExpenses": "일당 최대 18만원"
       },
       "productMetadata": {
         "targetGender": "M/F",
@@ -51,10 +50,10 @@
         "maxAge": 90,
         "isRenewal": true,
         "isSimpleScreening": true,
-        "premiumIndexKrw": 30000
+        "premiumIndexKrw": 11579
       },
       "underwritingRules": {
-        "eligibility": "유병력자 및 고령자 대상 간편심사로 가입 가능",
+        "eligibility": "3개월 내 입원/수술 필요 소견 없음, 1년 내 질병/상해 입원/수술 없음, 1년 내 암/심근경색/뇌졸중 진단/입원/수술 없음",
         "waiverOfPremium": [
           "상해 80% 이상 후유장해",
           "질병 80% 이상 후유장해"
@@ -68,26 +67,11 @@
             "C00-C97"
           ],
           "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 50000000,
-            "61-90": 20000000
-          },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
-        },
-        {
-          "coverageId": "cov-cancer-similar",
-          "name": "4대유사암진단비",
-          "targetDiseases": [
-            "C44",
-            "C73",
-            "D00-D09"
-          ],
-          "maxLimitByAge": {
             "0-40": 10000000,
             "41-60": 10000000,
-            "61-90": 5000000
+            "61-90": 10000000
           },
-          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액 지급"
         },
         {
           "coverageId": "cov-cerebrovascular",
@@ -96,11 +80,11 @@
             "I60-I69"
           ],
           "maxLimitByAge": {
-            "0-40": 20000000,
-            "41-60": 20000000,
+            "0-40": 10000000,
+            "41-60": 10000000,
             "61-90": 10000000
           },
-          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
+          "deductibleAndReduction": "1년 미만 50% 감액 지급"
         },
         {
           "coverageId": "cov-ischemic-heart",
@@ -109,14 +93,14 @@
             "I20-I25"
           ],
           "maxLimitByAge": {
-            "0-40": 20000000,
-            "41-60": 20000000,
+            "0-40": 10000000,
+            "41-60": 10000000,
             "61-90": 10000000
           },
-          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
+          "deductibleAndReduction": "1년 미만 50% 감액 지급"
         }
       ],
-      "analyzedAt": "2026-11-01T21:33:38.872Z"
+      "analyzedAt": "2026-12-02T14:46:25.968Z"
     },
     "한화 311 간편건강보험(연만기 갱신형) 무배당2604(일반고지형)": {
       "fullName": "한화 311 간편건강보험(연만기 갱신형) 무배당2604(일반고지형)",
@@ -130,13 +114,13 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/311_yeon(2604)_03_2.pdf"
       },
       "coreBenefits": [
-        "암, 뇌혈관질환, 허혈성심장질환 등 주요 3대 핵심 질환의 진단, 수술, 입원 및 치료비를 집중 보장합니다.",
-        "3·1·1 간편고지 유한 심사를 통해 병력이 있거나 나이가 많은 유병력자 및 고령자도 간편하게 가입 가능합니다.",
-        "표적항암약물허가치료, 항암양성자/중입자 방사선치료, 다빈치로봇수술 등 최신 비급여 신의료기술 치료비를 보장합니다.",
-        "간병인 사용 입원생활비 및 간호·간병통합서비스 입원 보장을 통해 입원 치료 시 간병비 부담을 경감해 줍니다."
+        "3.1.1 간편고지 질문항목 적용으로 유병력자 및 고령자도 서류 제출 부담 없이 간편 가입 가능",
+        "암, 뇌혈관질환, 허혈성심장질환 등 3대 성인병 진단비 및 수술비 보장",
+        "카티(CAR-T), 표적항암, 항암양성자/세기조절 방사선 치료 등 최신 항암 약물 및 방사선 치료 집중 보장",
+        "간병인 사용 입원일상생활비 및 간호·간병통합서비스 입원 보장 제공"
       ],
-      "premiumRange": "1~3만원대 (남자 40~50세, 30년만기 전기납 기준 약 12,000원~17,000원 수준)",
-      "recommendationFactor": "과거 병력이 있거나 만성질환이 있어 일반 건강보험 가입이 어려웠던 유병력자 및 고령층",
+      "premiumRange": "월 1만원~3만원대 (40세 상해1급 30년만기 전기납 기준 월 11,579원 수준)",
+      "recommendationFactor": "일반 심사 보험 가입이 어려운 만 15세~90세 유병력자 및 고령자 중 3대 질병과 간병인 사용 비용 보장을 원하는 고객",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
@@ -147,9 +131,140 @@
       "hasPremiumWaiver": false,
       "premiumWaiverCriteria": [],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 운전 목적(이륜차 운전 여부 등) 및 건강 상태에 따라 보험가입금액이 제한되거나 가입이 불가능할 수 있습니다.",
-        "최근 3개월 이내 입원/수술/추가검사 소견, 1년 이내 입원/수술, 1년 이내 6대 중대질환(암, 협심증, 심근경색, 뇌졸중, 간경화, 심장판막증) 진단/입원/수술 이력이 있는 경우 가입이 제한됩니다.",
-        "해약환급금미지급형 상품으로 보험료 납입기간 중 계약 해지 시 해약환급금이 지급되지 않습니다."
+        "피보험자의 직업, 직무, 건강상태에 따라 보험가입금액이 제한되거나 가입이 불가능할 수 있음",
+        "이륜자동차를 소유·사용·관리하는 경우 이륜자동차운전중상해 부담보 특별약관 부가",
+        "간편고지 가입 후 3개월 이내 일반계약심사를 통해 일반고지 상품으로 계약 전환 가능"
+      ],
+      "coverageLimits": {
+        "generalCancer": "최대 5,000만원 (가입연령 및 연령대별 차등)",
+        "similarCancer": "최대 1,000만원 (4대유사암 각 최초 1회한)",
+        "cerebrovascular": "최대 2,000만원 (연령대별 차등 적용)",
+        "ischemicHeart": "최대 2,000만원 (연령대별 차등 적용)",
+        "caregiverExpenses": "일당 최대 15만원 (간병인사용입원생활비 기준 / 1일 사용금액 7만원 이상 시 100% 지급)"
+      },
+      "productMetadata": {
+        "targetGender": "M/F",
+        "minAge": 15,
+        "maxAge": 90,
+        "isRenewal": true,
+        "isSimpleScreening": true,
+        "premiumIndexKrw": 11579
+      },
+      "underwritingRules": {
+        "eligibility": "만 15세부터 90세까지 3.1.1 간편고지 고지사항을 통과한 피보험자 가입 가능",
+        "waiverOfPremium": []
+      },
+      "coverages": [
+        {
+          "coverageId": "cov-cancer-general",
+          "name": "암(4대유사암제외)진단비",
+          "targetDiseases": [
+            "C00-C97"
+          ],
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 30000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "90일 면책기간 적용, 계약일로부터 1년 미만 시 50% 감액"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "C44",
+            "C73",
+            "D00-D09",
+            "D37-D48"
+          ],
+          "maxLimitByAge": {
+            "0-40": 10000000,
+            "41-60": 10000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 계약일로부터 1년 미만 시 50% 감액"
+        },
+        {
+          "coverageId": "cov-cerebrovascular",
+          "name": "뇌혈관질환진단비",
+          "targetDiseases": [
+            "I60-I69"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 10000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "면책기간 없음(단, 90일면책 특약 선택 시 90일 면책), 계약일로부터 1년 미만 시 50% 감액"
+        },
+        {
+          "coverageId": "cov-ischemic-heart",
+          "name": "허혈성심장질환진단비",
+          "targetDiseases": [
+            "I20-I25"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 10000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "면책기간 없음(단, 90일면책 특약 선택 시 90일 면책), 계약일로부터 1년 미만 시 50% 감액"
+        },
+        {
+          "coverageId": "cov-caregiver-expense",
+          "name": "간병인사용입원생활비(요양병원제외)",
+          "targetDiseases": [
+            "S00-T98",
+            "A00-N99"
+          ],
+          "maxLimitByAge": {
+            "0-40": 150000,
+            "41-60": 150000,
+            "61-90": 100000
+          },
+          "deductibleAndReduction": "면책기간 없음, 1일당 간병인 사용금액 7만원 미만 시 가입금액의 50% 지급"
+        }
+      ],
+      "analyzedAt": "2026-12-02T14:49:07.267Z"
+    },
+    "한화 3N5 더간편건강보험(세만기형) 무배당2604(간편고지형)": {
+      "fullName": "한화 3N5 더간편건강보험(세만기형) 무배당2604(간편고지형)",
+      "category": "상해/질병",
+      "status": "판매중",
+      "salesPeriod": "2026.04.01~현재",
+      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
+      "pdfUrls": {
+        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_the3N5se(2604)_01.pdf",
+        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_the3N5se(2604)_02.pdf",
+        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_the3N5se(2604)_03_1.pdf"
+      },
+      "coreBenefits": [
+        "유병력자 및 고령자를 위한 간편심사 건강보험",
+        "암, 뇌혈관, 심장질환 등 주요 질병 진단비 및 수술비 보장",
+        "간병인 지원 및 입원생활비 보장",
+        "상황에 따른 납입면제 및 보험료 부담 완화"
+      ],
+      "premiumRange": "약 99,158원 (1종, 1형 기준, 100세만기 20년납, 50세 남성 기준)",
+      "recommendationFactor": "일반 심사 보험 가입이 어려운 유병력자 및 고령자에게 적합한 간편심사 건강보험",
+      "targetAge": {
+        "minAge": 15,
+        "maxAge": 90
+      },
+      "renewalType": "혼합형",
+      "examinationType": "간편고지(유병자)",
+      "simsaCriteria": "3N5",
+      "hasPremiumWaiver": true,
+      "premiumWaiverCriteria": [
+        "상해 또는 질병으로 장해지급률 80% 이상 장해상태",
+        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정",
+        "뇌졸중 진단 확정",
+        "급성심근경색증 진단 확정",
+        "특정상해성뇌출혈 진단 확정"
+      ],
+      "underwritingNotes": [
+        "피보험자의 직업, 직무, 기타 사항으로 인해 가입금액이 제한되거나 인수가 불가능할 수 있음.",
+        "일부 담보의 경우 특정 신체부위나 질병에 대해 보장이 제한될 수 있음.",
+        "이륜자동차 운전 중 사고는 상해 관련 보장에서 제한될 수 있음."
       ],
       "coverageLimits": {
         "generalCancer": "최대 5,000만원",
@@ -164,177 +279,29 @@
         "maxAge": 90,
         "isRenewal": true,
         "isSimpleScreening": true,
-        "premiumIndexKrw": 16770
+        "premiumIndexKrw": 99158
       },
       "underwritingRules": {
-        "eligibility": "15세부터 90세까지의 유병력자 및 고령자 중 3·1·1 간편고지 질문항목에 해당하는 사항이 없는 경우 가입 가능합니다.",
-        "waiverOfPremium": []
-      },
-      "coverages": [
-        {
-          "coverageId": "cov-cancer-general",
-          "name": "암(4대유사암제외)진단비(간편,갱신형)",
-          "targetDiseases": [
-            "C00-C97"
-          ],
-          "maxLimitByAge": {
-            "15-70": 50000000,
-            "71-80": 30000000,
-            "81-90": 10000000
-          },
-          "deductibleAndReduction": " 최초계약일로부터 90일 면책기간 적용, 1년 미만 진단 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-cancer-similar",
-          "name": "4대유사암진단비(간편,갱신형)",
-          "targetDiseases": [
-            "C44",
-            "C73",
-            "D00-D09",
-            "D37-D48"
-          ],
-          "maxLimitByAge": {
-            "15-70": 10000000,
-            "71-80": 5000000,
-            "81-90": 3000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 최초계약일로부터 1년 미만 진단 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-cerebrovascular",
-          "name": "뇌혈관질환진단비(간편,갱신형)",
-          "targetDiseases": [
-            "I60-I69"
-          ],
-          "maxLimitByAge": {
-            "15-70": 20000000,
-            "71-80": 10000000,
-            "81-90": 5000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 최초계약일로부터 1년 미만 진단 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-ischemic-heart",
-          "name": "허혈성심장질환진단비(간편,갱신형)",
-          "targetDiseases": [
-            "I20-I25"
-          ],
-          "maxLimitByAge": {
-            "15-70": 20000000,
-            "71-80": 10000000,
-            "81-90": 5000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 최초계약일로부터 1년 미만 진단 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-caregiver-expense",
-          "name": "간병인사용입원생활비(요양병원제외,연간180일한도)(간편,갱신형)",
-          "targetDiseases": [
-            "S00-T98",
-            "A00-N99"
-          ],
-          "maxLimitByAge": {
-            "15-70": 150000,
-            "71-80": 100000,
-            "81-90": 50000
-          },
-          "deductibleAndReduction": "면책기간 및 감액기간 없음 (1일당 사용금액 7만원 미만 시 가입금액의 50% 지급)"
-        }
-      ],
-      "analyzedAt": "2026-11-01T21:35:26.601Z"
-    },
-    "한화 3N5 더간편건강보험(세만기형) 무배당2604(간편고지형)": {
-      "fullName": "한화 3N5 더간편건강보험(세만기형) 무배당2604(간편고지형)",
-      "category": "상해/질병",
-      "status": "판매중",
-      "salesPeriod": "2026.04.01~현재",
-      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
-      "pdfUrls": {
-        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_the3N5se(2604)_01.pdf",
-        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_the3N5se(2604)_02.pdf",
-        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_the3N5se(2604)_03_1.pdf"
-      },
-      "coreBenefits": [
-        "암 진단 시 진단급여금 지급",
-        "뇌혈관질환, 허혈성심장질환 진단 시 진단급여금 지급",
-        "수술 시 진단급여금 지급",
-        "간병인 사용 시 입원 생활비 지원"
-      ],
-      "premiumRange": "월 3만원 수준",
-      "recommendationFactor": "고령자 및 유병력자도 간편하게 가입 가능",
-      "targetAge": {
-        "minAge": 15,
-        "maxAge": 90
-      },
-      "renewalType": "갱신형",
-      "examinationType": "간편고지(유병자)",
-      "simsaCriteria": "3.1.1, 3.2.5, 3.N.5",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 시",
-        "뇌졸중 진단 시",
-        "급성심근경색증 진단 시",
-        "특정상해성뇌출혈 진단 시",
-        "상해로 장해분류표에서 정한 장해지급률 80% 이상 발생 시",
-        "질병으로 장해분류표에서 정한 장해지급률 80% 이상 발생 시"
-      ],
-      "underwritingNotes": [
-        "일부 질병 및 신체 부위에 대한 인수 제한 또는 할증이 있을 수 있음.",
-        "흡연 여부, 직업, 운전 여부에 따라 인수 조건이 달라질 수 있음.",
-        "간편고지 상품은 일반고지 상품 대비 보험료가 할증됨."
-      ],
-      "coverageLimits": {
-        "generalCancer": "주계약 암진단비(유사암 제외) 최대 5천만원 (종 및 간편고지 유형에 따라 차등)",
-        "similarCancer": "유사암진단비 최대 1천만원 (종 및 간편고지 유형에 따라 차등)",
-        "cerebrovascular": "뇌혈관질환진단비 최대 2천만원",
-        "ischemicHeart": "허혈성심장질환진단비 최대 2천만원",
-        "caregiverExpenses": "간병인사용입원생활비 일당 최대 15만원"
-      },
-      "productMetadata": {
-        "targetGender": "M/F",
-        "minAge": 15,
-        "maxAge": 90,
-        "isRenewal": true,
-        "isSimpleScreening": true,
-        "premiumIndexKrw": 30000
-      },
-      "underwritingRules": {
-        "eligibility": "직업, 운전, 흡연 등 일부 조건에 따라 인수 제한 또는 보험료 할증이 있을 수 있습니다.",
+        "eligibility": "유병력자 및 고령자도 간편한 고지 항목을 통해 가입 가능한 건강보험",
         "waiverOfPremium": [
-          "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 시",
-          "뇌졸중 진단 시",
-          "급성심근경색증 진단 시",
-          "특정상해성뇌출혈 진단 시",
-          "상해로 장해분류표에서 정한 장해지급률 80% 이상 발생 시",
-          "질병으로 장해분류표에서 정한 장해지급률 80% 이상 발생 시"
+          "장해지급률 80% 이상",
+          "암 진단 확정",
+          "뇌졸중 진단 확정",
+          "급성심근경색증 진단 확정",
+          "특정상해성뇌출혈 진단 확정"
         ]
       },
       "coverages": [
         {
           "coverageId": "cov-cancer-general",
-          "name": "암진단비(유사암제외)",
+          "name": "암(4대유사암제외)진단비",
           "targetDiseases": [
-            "C00-C96"
+            "C00-C97"
           ],
           "maxLimitByAge": {
-            "0-15": 50000000,
-            "16-65": 50000000,
-            "66-80": 20000000,
-            "81-90": 10000000
-          },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
-        },
-        {
-          "coverageId": "cov-cancer-similar",
-          "name": "유사암진단비",
-          "targetDiseases": [
-            "C00-C96"
-          ],
-          "maxLimitByAge": {
-            "0-15": 10000000,
-            "16-65": 10000000,
-            "66-80": 5000000,
-            "81-90": 2000000
+            "0-40": 50000000,
+            "41-60": 50000000,
+            "61-90": 30000000
           },
           "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         },
@@ -345,12 +312,11 @@
             "I60-I69"
           ],
           "maxLimitByAge": {
-            "0-15": 20000000,
-            "16-65": 20000000,
-            "66-80": 10000000,
-            "81-90": 5000000
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 10000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
+          "deductibleAndReduction": "가입 후 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-ischemic-heart",
@@ -359,27 +325,14 @@
             "I20-I25"
           ],
           "maxLimitByAge": {
-            "0-15": 20000000,
-            "16-65": 20000000,
-            "66-80": 10000000,
-            "81-90": 5000000
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 10000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
-        },
-        {
-          "coverageId": "cov-caregiver-expense",
-          "name": "간병인사용입원생활비",
-          "targetDiseases": [],
-          "maxLimitByAge": {
-            "0-15": 150000,
-            "16-65": 150000,
-            "66-80": 150000,
-            "81-90": 150000
-          },
-          "deductibleAndReduction": null
+          "deductibleAndReduction": "가입 후 1년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T21:40:19.325Z"
+      "analyzedAt": "2026-12-02T14:52:42.606Z"
     },
     "한화 3N5 더간편건강보험(세만기형) 무배당2604(일반고지형)": {
       "fullName": "한화 3N5 더간편건강보험(세만기형) 무배당2604(일반고지형)",
@@ -393,32 +346,31 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_the3N5se(2604)_03_2.pdf"
       },
       "coreBenefits": [
-        "암, 뇌질환, 심장질환 등 주요 3대 질병에 대한 진단 및 치료 보장",
-        "상해 및 질병으로 인한 입원비와 간병인 지원 서비스 제공",
-        "다빈치로봇수술, 표적항암약물치료 등 최신 암 치료 기법 보장",
-        "납입면제 제도를 통한 보험료 납입 부담 완화"
+        "암, 뇌혈관질환, 심장질환 등 주요 질병의 진단 및 수술비를 포괄적으로 보장합니다.",
+        "상해 및 질병으로 인한 입원 시 간병인 지원 서비스 또는 사용비용을 보장합니다.",
+        "질병 또는 상해로 80% 이상 후유장해 시 보장보험료 납입이 면제됩니다.",
+        "재진단암, 항암치료, 혈관색전술 등 암과 심뇌혈관질환의 최신 치료를 보장합니다."
       ],
-      "premiumRange": "15~90세 가입 가능하며 가입 조건 및 담보 설정에 따라 상이함",
-      "recommendationFactor": "유병력자나 고령자도 간편 심사를 통해 가입 가능한 건강보험",
+      "premiumRange": "상품의 형태 및 가입 조건에 따라 다양하나 대략 3~10만원대 수준",
+      "recommendationFactor": "과거 병력이나 고령 등으로 일반 보험 가입이 어려웠던 유병력자 및 고령자에게 추천합니다.",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
-      "renewalType": "갱신형 및 비갱신형 혼합",
-      "examinationType": "일반고지(건강체)",
+      "renewalType": "혼합형",
+      "examinationType": "일반고지",
       "simsaCriteria": "없음",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "상해로 장해지급률 80% 이상 된 경우",
-        "질병으로 장해지급률 80% 이상 된 경우",
-        "암 진단 확정 시 (기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
-        "뇌졸중 진단 확정 시",
-        "급성심근경색증 진단 확정 시"
+        "상해 또는 질병으로 장해분류표상 장해지급률 80% 이상이 된 경우",
+        "납입면제보장개시일 이후 '암'으로 진단확정된 경우 (기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
+        "뇌졸중으로 진단확정된 경우",
+        "급성심근경색증으로 진단확정된 경우"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 건강상태에 따라 가입금액 제한 또는 인수가 불가능할 수 있음",
-        "일부 담보는 건강진단 결과를 요구할 수 있음",
-        "일부 특별약관은 동시 가입 조건이 존재함"
+        "피보험자의 직업, 직무, 기타 사항에 따라 가입 금액이 제한되거나 인수가 불가능할 수 있음.",
+        "일부 특약은 가입 시점의 건강검진 결과를 요구할 수 있음.",
+        "이륜자동차 운전 중 상해 사고에 대해서는 보장이 제한되는 경우 있음."
       ],
       "coverageLimits": {
         "generalCancer": "최대 5,000만원",
@@ -433,16 +385,16 @@
         "maxAge": 90,
         "isRenewal": true,
         "isSimpleScreening": false,
-        "premiumIndexKrw": 30000
+        "premiumIndexKrw": 50000
       },
       "underwritingRules": {
-        "eligibility": "15세부터 90세까지 가입 가능하며 직업, 직무 및 건강검진 결과에 따라 인수 여부가 결정됨",
+        "eligibility": "15세부터 90세까지 상해 및 질병 위험을 보장하는 건강보험입니다.",
         "waiverOfPremium": [
-          "상해 장해지급률 80% 이상",
-          "질병 장해지급률 80% 이상",
-          "암 진단 확정 (유사암 제외)",
-          "뇌졸중 진단 확정",
-          "급성심근경색증 진단 확정"
+          "상해 80% 이상 후유장해",
+          "질병 80% 이상 후유장해",
+          "암 진단",
+          "뇌졸중 진단",
+          "급성심근경색증 진단"
         ]
       },
       "coverages": [
@@ -457,23 +409,7 @@
             "41-60": 30000000,
             "61-90": 10000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-cancer-similar",
-          "name": "4대유사암진단비",
-          "targetDiseases": [
-            "C44",
-            "C73",
-            "D00-D09",
-            "D37-D48"
-          ],
-          "maxLimitByAge": {
-            "0-40": 10000000,
-            "41-60": 10000000,
-            "61-90": 10000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액 지급"
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-cerebrovascular",
@@ -483,10 +419,10 @@
           ],
           "maxLimitByAge": {
             "0-40": 20000000,
-            "41-60": 20000000,
-            "61-90": 20000000
+            "41-60": 15000000,
+            "61-90": 5000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액 지급"
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-ischemic-heart",
@@ -496,13 +432,13 @@
           ],
           "maxLimitByAge": {
             "0-40": 20000000,
-            "41-60": 20000000,
-            "61-90": 20000000
+            "41-60": 15000000,
+            "61-90": 5000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액 지급"
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T21:43:14.060Z"
+      "analyzedAt": "2026-12-02T14:56:36.643Z"
     },
     "한화 3N5 더간편건강보험(연만기 갱신형) 무배당2604(간편고지형)": {
       "fullName": "한화 3N5 더간편건강보험(연만기 갱신형) 무배당2604(간편고지형)",
@@ -516,39 +452,39 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_the3N5yeon(2604)_03_1.pdf"
       },
       "coreBenefits": [
-        "암, 뇌혈관질환, 허혈성심장질환 등 주요 3대 질병 진단비 보장",
-        "상해 및 질병으로 인한 입원비 및 수술비 보장",
-        "간병인 지원 및 사용비용 보장",
-        "다빈치로봇수술 및 표적항암약물허가치료 등 최신 암 치료 보장"
+        "유병력자 및 고령자도 간편 심사를 통해 암, 뇌, 심장 질환 보장 가능",
+        "암, 뇌졸중, 급성심근경색증 등 중증 질환 진단 시 보험료 납입 면제",
+        "항암방사선/약물치료 및 표적항암약물허가치료 등 암 관련 특화 보장",
+        "질병 또는 상해로 인한 입원 및 간병인 지원 서비스 제공"
       ],
-      "premiumRange": "월 7,946원 수준 (기준: 40세, 상해 1급, 30년만기 전기납 1종 1형)",
-      "recommendationFactor": "유병력자 및 고령자 등 일반심사보험 가입이 어려운 고객을 위한 간편고지 보장 상품",
+      "premiumRange": "7,946원 수준 (40세 남자 기준)",
+      "recommendationFactor": "일반 심사 보험 가입이 어려운 유병력자 및 고령층 대상",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
       "renewalType": "갱신형",
       "examinationType": "간편고지(유병자)",
-      "simsaCriteria": "3.N.5",
+      "simsaCriteria": "3N5",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "상해/질병 장해지급률 80% 이상 상태",
-        "암 진단 확정(유사암 제외)",
+        "상해 또는 질병으로 인한 장해지급률 80% 이상 장해 상태 발생",
+        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정",
         "뇌졸중 진단 확정",
         "급성심근경색증 진단 확정",
-        "특정상해성뇌출혈 진단 확정(1종 및 4종에 한함)"
+        "특정상해성뇌출혈 진단 확정(일부 운영형)"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타 사항에 따라 가입금액 제한 또는 인수가 불가능할 수 있음",
-        "건강진단 결과를 요구할 수 있으며, 기왕증에 따라 보장이 제한될 수 있음",
-        "암 및 중대 질병 진단 확정 시 해당 담보의 보장 개시일은 계약일로부터 90일이 지난 날의 다음 날임"
+        "직업, 직무, 기타 사항에 따라 보험가입금액 제한 또는 인수가 불가할 수 있음.",
+        "일부 담보의 경우 건강진단 결과를 요구할 수 있음.",
+        "갱신 시 기초율 변동(나이 증가 등)에 따라 보험료가 인상 또는 인하될 수 있음."
       ],
       "coverageLimits": {
         "generalCancer": "최대 5,000만원",
         "similarCancer": "최대 1,000만원",
         "cerebrovascular": "최대 2,000만원",
         "ischemicHeart": "최대 2,000만원",
-        "caregiverExpenses": "일당 최대 15만원"
+        "caregiverExpenses": "일당 최대 180일 한도"
       },
       "productMetadata": {
         "targetGender": "M/F",
@@ -556,14 +492,13 @@
         "maxAge": 90,
         "isRenewal": true,
         "isSimpleScreening": true,
-        "premiumIndexKrw": 7946
+        "premiumIndexKrw": 8000
       },
       "underwritingRules": {
-        "eligibility": "유병력자나 고령자도 간소화된 알릴의무 항목으로 가입 가능한 상품",
+        "eligibility": "유병력자 및 고령자를 대상으로 계약 전 알릴의무 항목을 간소화하여 심사하는 상품입니다.",
         "waiverOfPremium": [
-          "상해 80% 이상 후유장해",
-          "질병 80% 이상 후유장해",
-          "암 진단(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
+          "장해지급률 80% 이상 상해/질병 장해",
+          "암 진단(제외암종 있음)",
           "뇌졸중 진단",
           "급성심근경색증 진단",
           "특정상해성뇌출혈 진단"
@@ -581,7 +516,22 @@
             "41-60": 30000000,
             "61-90": 10000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 계약일로부터 1년 미만 시 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "D00-D09",
+            "C44",
+            "D44.0"
+          ],
+          "maxLimitByAge": {
+            "0-40": 10000000,
+            "41-60": 5000000,
+            "61-90": 2000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-cerebrovascular",
@@ -594,10 +544,23 @@
             "41-60": 15000000,
             "61-90": 5000000
           },
-          "deductibleAndReduction": "가입 후 1년 미만 시 50% 감액"
+          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-ischemic-heart",
+          "name": "허혈성심장질환진단비",
+          "targetDiseases": [
+            "I20-I25"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 15000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T21:47:06.243Z"
+      "analyzedAt": "2026-12-02T14:59:48.291Z"
     },
     "한화 3N5 더간편건강보험(연만기 갱신형) 무배당2604(일반고지형)": {
       "fullName": "한화 3N5 더간편건강보험(연만기 갱신형) 무배당2604(일반고지형)",
@@ -611,368 +574,36 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_the3N5yeon(2604)_03_2.pdf"
       },
       "coreBenefits": [
-        "암, 뇌혈관질환, 허혈성심장질환 등 주요 3대 질병 및 각종 수술·입원비 보장",
-        "3N5 간편고지 구조(305~355형) 적용으로 유병력자 및 고령자도 간소한 심사로 가입 가능",
-        "가입 후 무사고 기간 경과 시 더 저렴한 고지 유형으로 전환 가능한 무사고 계약전환제도 운영",
-        "해약환급금 미지급형 선택 시 표준형 대비 저렴한 보험료로 가입 가능"
+        "상해 및 질병으로 인한 사망, 입원, 수술, 진단비 등 폭넓은 보장",
+        "뇌혈관질환, 허혈성심장질환 등 주요 2대 질환 집중 보장",
+        "암 진단부터 치료비까지 단계별 암 보장 제공",
+        "간병인 지원 서비스 및 관련 입원비 보장"
       ],
-      "premiumRange": "월 1~3만원대",
-      "recommendationFactor": "과거 병력이 있거나 연령 제한으로 일반 심사 보험 가입이 어려웠던 유병력자 및 고령층",
+      "premiumRange": "약 7,946원 수준 (기준: 남자 40세, 상해 1급, 30년 만기 전기납)",
+      "recommendationFactor": "과거 병력이 있거나 고령으로 인해 일반심사 보험 가입이 어려운 피보험자에게 추천",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
       "renewalType": "갱신형",
-      "examinationType": "간편고지(유병자)",
-      "simsaCriteria": "3.N.5",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "상해 80% 이상 후유장해 발생 시",
-        "질병 80% 이상 후유장해 발생 시",
-        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정 시",
-        "뇌졸중 진단 확정 시",
-        "급성심근경색증 진단 확정 시",
-        "특정상해성뇌출혈 진단 확정 시(5대사유 플랜 해당)"
-      ],
-      "underwritingNotes": [
-        "피보험자의 직업, 직무, 건강상태 등에 따라 가입 한도가 제한되거나 인수가 불가능할 수 있습니다.",
-        "해약환급금미지급형은 납입기간 중 해지 시 환급금이 없으며, 가입 후 보장 추가 및 가입금액 증액이 불가합니다.",
-        "최초계약일로부터 90일 이내 암 진단 시 보장이 개시되지 않는 면책기간이 적용됩니다."
-      ],
-      "coverageLimits": {
-        "generalCancer": "최대 5,000만원 (연령 및 플랜별 차등)",
-        "similarCancer": "최대 1,000만원",
-        "cerebrovascular": "최대 2,000만원",
-        "ischemicHeart": "최대 2,000만원",
-        "caregiverExpenses": "일당 최대 15만원 또는 간병인 지원 서비스 제공"
-      },
-      "productMetadata": {
-        "targetGender": "M/F",
-        "minAge": 15,
-        "maxAge": 90,
-        "isRenewal": true,
-        "isSimpleScreening": true,
-        "premiumIndexKrw": 15000
-      },
-      "underwritingRules": {
-        "eligibility": "만 15세부터 90세까지 간편고지 질문(3개월 이내 입원/수술/추가검사 소견, N년 이내 입원/수술, 5년 이내 6대중대질환)에 해당하지 않으면 가입 가능합니다.",
-        "waiverOfPremium": [
-          "상해 80% 이상 후유장해",
-          "질병 80% 이상 후유장해",
-          "암 진단(유사암 제외)",
-          "뇌졸중 진단",
-          "급성심근경색증 진단",
-          "특정상해성뇌출혈 진단(5대사유 운영형)"
-        ]
-      },
-      "coverages": [
-        {
-          "coverageId": "cov-cancer-general",
-          "name": "암(4대유사암제외)진단비",
-          "targetDiseases": [
-            "C00-C97"
-          ],
-          "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 30000000,
-            "61-90": 20000000
-          },
-          "deductibleAndReduction": "계약일부터 90일 면책기간 적용, 1년 미만 진단 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-cancer-similar",
-          "name": "4대유사암진단비",
-          "targetDiseases": [
-            "C44",
-            "C73",
-            "D00-D09",
-            "D37-D48"
-          ],
-          "maxLimitByAge": {
-            "0-40": 10000000,
-            "41-60": 10000000,
-            "61-90": 10000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 계약일부터 1년 미만 진단 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-cerebrovascular",
-          "name": "뇌혈관질환진단비",
-          "targetDiseases": [
-            "I60-I69"
-          ],
-          "maxLimitByAge": {
-            "0-40": 20000000,
-            "41-60": 20000000,
-            "61-90": 10000000
-          },
-          "deductibleAndReduction": "면책기간 없음(90일 면책특약 선택 시 90일 면책), 1년 미만 진단 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-ischemic-heart",
-          "name": "허혈성심장질환진단비",
-          "targetDiseases": [
-            "I20-I25"
-          ],
-          "maxLimitByAge": {
-            "0-40": 20000000,
-            "41-60": 20000000,
-            "61-90": 10000000
-          },
-          "deductibleAndReduction": "면책기간 없음(90일 면책특약 선택 시 90일 면책), 1년 미만 진단 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-caregiver-expense",
-          "name": "간병인사용입원생활비",
-          "targetDiseases": [
-            "ALL"
-          ],
-          "maxLimitByAge": {
-            "0-40": 150000,
-            "41-60": 150000,
-            "61-90": 150000
-          },
-          "deductibleAndReduction": "1회 입원당 180일 한도, 질병의 경우 1년 미만 사용 시 50% 감액 지급"
-        }
-      ],
-      "analyzedAt": "2026-11-01T21:48:46.906Z"
-    },
-    "한화 가정생활종합보험 무배당2604": {
-      "fullName": "한화 가정생활종합보험 무배당2604",
-      "category": "상해/질병",
-      "status": "판매중",
-      "salesPeriod": "2026.04.01~현재",
-      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
-      "pdfUrls": {
-        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/HOMELIFE(2604)_01.pdf",
-        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/HOMELIFE(2604)_02.pdf",
-        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/HOMELIFE(2604)_03.pdf"
-      },
-      "coreBenefits": [
-        "상해 및 질병으로 인한 후유장해와 사망을 종합적으로 보장합니다.",
-        "골절, 화상, 깁스치료 등 일상 속 상해 사고에 대한 치료비를 든든하게 보장합니다.",
-        "주택 화재, 급배수시설 누출 등 재물 손해와 일상생활 배상책임을 보장합니다.",
-        "자동차 사고 관련 형사합의금, 변호사 선임비용 등 운전자 관련 위험을 보장합니다."
-      ],
-      "premiumRange": "3만원 수준 (가입 조건에 따라 상이)",
-      "recommendationFactor": "주택 거주자로서 일상생활 중 발생할 수 있는 재물 손해, 배상책임 및 운전자 보장까지 종합적인 위험 대비가 필요한 사용자에게 추천합니다.",
-      "targetAge": {
-        "minAge": 0,
-        "maxAge": 97
-      },
-      "renewalType": "혼합형",
       "examinationType": "일반고지(건강체)",
       "simsaCriteria": "없음",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "상해 50% 이상 후유장해 발생 시",
-        "자동차 사고 부상등급(1-5급) 발생 시"
+        "상해로 장해지급률 80% 이상 장해상태",
+        "질병으로 장해지급률 80% 이상 장해상태",
+        "납입면제보장개시일 이후 암 진단(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
+        "뇌졸중 진단",
+        "급성심근경색증 진단",
+        "특정상해성뇌출혈 진단"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타사항에 따라 가입 금액이 제한되거나 인수가 불가능할 수 있습니다.",
-        "경우에 따라 건강진단 결과를 요구할 수 있습니다.",
-        "보통약관 및 특별약관의 가입 나이와 보험 기간이 다르므로 확인이 필요합니다."
+        "피보험자의 직업, 직무, 기타사항으로 인해 보험가입금액이 제한되거나 인수가 불가능할 수 있음",
+        "경우에 따라 건강진단 결과를 요구할 수 있음",
+        "갱신 시 기초율 변동(나이 증가 등)에 따라 보험료가 인상 또는 인하될 수 있음"
       ],
       "coverageLimits": {
-        "generalCancer": "없음",
-        "similarCancer": "없음",
-        "cerebrovascular": "없음",
-        "ischemicHeart": "없음",
-        "caregiverExpenses": "일당 최대 10만원 (간병인사용상해입원비Ⅱ)"
-      },
-      "productMetadata": {
-        "targetGender": "M/F",
-        "minAge": 0,
-        "maxAge": 97,
-        "isRenewal": true,
-        "isSimpleScreening": false,
-        "premiumIndexKrw": 30000
-      },
-      "underwritingRules": {
-        "eligibility": "보통약관의 경우 0세부터 80세까지 가입 가능하며, 직업/직무 등에 따른 인수 심사 기준을 따릅니다.",
-        "waiverOfPremium": [
-          "상해 50% 이상 후유장해",
-          "자동차 사고 부상등급(1-5급)"
-        ]
-      },
-      "coverages": [
-        {
-          "coverageId": "cov-injury-death",
-          "name": "상해사망",
-          "targetDiseases": [
-            "S00-T98"
-          ],
-          "maxLimitByAge": {
-            "0-40": 200000000,
-            "41-60": 200000000,
-            "61-90": 200000000
-          },
-          "deductibleAndReduction": "없음"
-        },
-        {
-          "coverageId": "cov-accident-liability",
-          "name": "가족일상생활중배상책임Ⅳ",
-          "targetDiseases": [
-            "배상책임사고"
-          ],
-          "maxLimitByAge": {
-            "0-40": 100000000,
-            "41-60": 100000000,
-            "61-90": 100000000
-          },
-          "deductibleAndReduction": "누수사고 50만원, 누수사고 외 20만원 공제"
-        }
-      ],
-      "analyzedAt": "2026-11-01T21:51:15.518Z"
-    },
-    "한화 건강쑥쑥 어린이보험 무배당2604": {
-      "fullName": "한화 건강쑥쑥 어린이보험 무배당2604",
-      "category": "상해/질병",
-      "status": "판매중",
-      "salesPeriod": "2026.04.01~현재",
-      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
-      "pdfUrls": {
-        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/ttok(2604)_01.pdf",
-        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/ttok(2604)_02.pdf",
-        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/ttok(2604)_03.pdf"
-      },
-      "coreBenefits": [
-        "태아부터 성인, 부양자까지 전 연령대를 아우르는 맞춤형 보장 설계 가능",
-        "암, 뇌혈관질환, 심혈관질환 등 주요 성인질환에 대한 체계적인 진단 및 수술 보장",
-        "간병인 지원 서비스 또는 사용비용 지원을 통한 실질적인 간병비 보장",
-        "계약전환제도를 통해 자녀 성장에 맞춰 만기 시점 보장 연장 가능"
-      ],
-      "premiumRange": "2만원~5만원 수준",
-      "recommendationFactor": "자녀의 성장 시기별 위험에 대비하고, 간병비 및 주요 성인질환 보장을 미리 확보하고자 하는 사용자층",
-      "targetAge": {
-        "minAge": 0,
-        "maxAge": 90
-      },
-      "renewalType": "혼합형",
-      "examinationType": "일반고지 및 간편고지",
-      "simsaCriteria": "3.10.5, 3.5.5, 3.N.5 등 상품별로 다름",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "상해로 인한 장해지급률 50% 이상 장해상태 시",
-        "질병으로 인한 장해지급률 50% 이상 장해상태 시",
-        "암 진단 확정 시(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
-        "뇌혈관질환 진단 확정 시",
-        "심혈관질환 진단 확정 시",
-        "특정양성뇌종양 진단 확정 시",
-        "중대한 재생불량성빈혈 진단 확정 시",
-        "특정상해성뇌출혈 진단 확정 시",
-        "특정상해성장기손상 진단 확정 시",
-        "특정심장방실및전도장애 진단 확정 시"
-      ],
-      "underwritingNotes": [
-        "피보험자의 직업, 직무, 건강상태에 따라 가입금액 제한 또는 인수 불가능할 수 있음.",
-        "일부 담보는 계약일로부터 특정 기간 내 가입 시 보험금 지급이 제한되거나 감액될 수 있음.",
-        "태아 가입 시 선천기형, 변형, 염색체 이상 등에 대한 보장 여부를 약관에서 반드시 확인해야 함."
-      ],
-      "coverageLimits": {
-        "generalCancer": "100세만기, 20년납 기준 최대 5,000만원",
-        "similarCancer": "최대 1,000만원",
-        "cerebrovascular": "최대 3,000만원",
-        "ischemicHeart": "최대 3,000만원",
-        "caregiverExpenses": "일당 최대 7만원"
-      },
-      "productMetadata": {
-        "targetGender": "M/F",
-        "minAge": 0,
-        "maxAge": 90,
-        "isRenewal": true,
-        "isSimpleScreening": true,
-        "premiumIndexKrw": 30000
-      },
-      "underwritingRules": {
-        "eligibility": "태아부터 90세까지 가입 가능하며, 일반고지형 및 다양한 간편고지(유병자) 유형 선택 가능",
-        "waiverOfPremium": [
-          "상해 50% 이상 후유장해",
-          "질병 50% 이상 후유장해",
-          "암 진단 확정",
-          "뇌혈관질환 진단 확정",
-          "심혈관질환 진단 확정",
-          "특정양성뇌종양 진단 확정",
-          "중대한 재생불량성빈혈 진단 확정",
-          "특정상해성뇌출혈 진단 확정",
-          "특정상해성장기손상 진단 확정",
-          "특정심장방실및전도장애 진단 확정"
-        ]
-      },
-      "coverages": [
-        {
-          "coverageId": "cov-cancer-general",
-          "name": "암(4대유사암제외)진단비",
-          "targetDiseases": [
-            "C00-C97"
-          ],
-          "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 30000000,
-            "61-90": 10000000
-          },
-          "deductibleAndReduction": "보장개시일 이후(가입 후 90일 면책, 1년 미만 시 50% 감액)"
-        },
-        {
-          "coverageId": "cov-cerebrovascular",
-          "name": "뇌혈관질환진단비",
-          "targetDiseases": [
-            "I60-I69"
-          ],
-          "maxLimitByAge": {
-            "0-40": 30000000,
-            "41-60": 20000000,
-            "61-90": 10000000
-          },
-          "deductibleAndReduction": "보장개시일 이후, 1년 미만 시 50% 감액"
-        }
-      ],
-      "analyzedAt": "2026-11-01T21:54:11.216Z"
-    },
-    "한화 굿밸런스종합보험(연만기 갱신형) 무배당2604": {
-      "fullName": "한화 굿밸런스종합보험(연만기 갱신형) 무배당2604",
-      "category": "상해/질병",
-      "status": "판매중",
-      "salesPeriod": "2026.04.01~현재",
-      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
-      "pdfUrls": {
-        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/GOODBAL(2604)_01.pdf",
-        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/GOODBAL(2604)_02.pdf",
-        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/GOODBAL(2604)_03.pdf"
-      },
-      "coreBenefits": [
-        "최초가입 후 10년·20년·30년·50년 주기 갱신을 통해 최대 100세까지 종합 보장",
-        "암, 뇌졸중, 급성심근경색증 진단 및 80% 이상 후유장해 등 8대 사유 발생 시 보장보험료 납입면제",
-        "통합암, 전이암, 표적항암약물치료, 카티(CAR-T) 항암치료 등 최신 암 치료 담보 집중 보장",
-        "간병인사용입원일당, 간호간병통합서비스 및 다빈치로봇수술비 등 정밀 의료 및 간병 혜택 강화"
-      ],
-      "premiumRange": "4만원대 (40세 남성, 20년만기 기준 약 40,000원)",
-      "recommendationFactor": "암·뇌·심장 3대 성인병 질환 및 최신 암 치료, 간병인 비용을 종합적으로 대비하고자 하는 성인 및 유병자층",
-      "targetAge": {
-        "minAge": 15,
-        "maxAge": 90
-      },
-      "renewalType": "갱신형",
-      "examinationType": "일반고지(건강체)",
-      "simsaCriteria": "3.5.5 및 3.N.5 (간편고지형 선택 시)",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "상해로 장해지급률 80% 이상 상태가 된 경우",
-        "질병으로 장해지급률 80% 이상 상태가 된 경우",
-        "납입면제보장개시일 이후 암 진단 확정 시 (기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
-        "뇌졸중 진단 확정 시",
-        "급성심근경색증 진단 확정 시",
-        "말기간경화 진단 확정 시",
-        "말기폐질환 진단 확정 시",
-        "말기신부전증 진단 확정 시"
-      ],
-      "underwritingNotes": [
-        "피보험자의 직업, 직무, 건강상태에 따라 가입금액이 제한되거나 가입이 불가능할 수 있습니다.",
-        "이륜자동차를 운전(탑승 포함)하는 경우 이륜자동차운전중상해 부담보 특별약관이 부가될 수 있습니다.",
-        "갱신 시 연령 증가 및 위험률 변동에 따라 갱신보험료가 인상될 수 있습니다."
-      ],
-      "coverageLimits": {
-        "generalCancer": "최대 2,000만원",
+        "generalCancer": "최대 5,000만원",
         "similarCancer": "최대 1,000만원",
         "cerebrovascular": "최대 2,000만원",
         "ischemicHeart": "최대 2,000만원",
@@ -984,274 +615,13 @@
         "maxAge": 90,
         "isRenewal": true,
         "isSimpleScreening": false,
-        "premiumIndexKrw": 40000
+        "premiumIndexKrw": 8000
       },
       "underwritingRules": {
-        "eligibility": "15세부터 90세까지 피보험자의 건강상태 및 직무에 따라 심사 후 가입 가능합니다.",
+        "eligibility": "15세부터 90세까지 가입 가능하며, 직업 및 직무에 따라 인수 제한될 수 있음",
         "waiverOfPremium": [
           "상해 80% 이상 후유장해",
           "질병 80% 이상 후유장해",
-          "암(유사암 제외) 진단 확정",
-          "뇌졸중 진단 확정",
-          "급성심근경색증 진단 확정",
-          "말기간경화 진단 확정",
-          "말기폐질환 진단 확정",
-          "말기신부전증 진단 확정"
-        ]
-      },
-      "coverages": [
-        {
-          "coverageId": "cov-cancer-general",
-          "name": "암(4대유사암제외)진단비(갱신형)",
-          "targetDiseases": [
-            "C00-C97"
-          ],
-          "maxLimitByAge": {
-            "15-50": 20000000,
-            "51-70": 20000000,
-            "71-90": 10000000
-          },
-          "deductibleAndReduction": "보장개시일(계약일 포함 90일 지난 날의 다음날), 계약일로부터 1년 미만 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-cancer-similar",
-          "name": "4대유사암진단비(갱신형)",
-          "targetDiseases": [
-            "C44",
-            "C73",
-            "D00-D09",
-            "D37-D48"
-          ],
-          "maxLimitByAge": {
-            "15-50": 10000000,
-            "51-70": 10000000,
-            "71-90": 5000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 최초계약일부터 1년 미만 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-cerebrovascular",
-          "name": "뇌혈관질환진단비(갱신형)",
-          "targetDiseases": [
-            "I60-I69"
-          ],
-          "maxLimitByAge": {
-            "15-50": 20000000,
-            "51-70": 20000000,
-            "71-90": 10000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 최초계약일부터 1년 미만 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-ischemic-heart",
-          "name": "허혈성심장질환진단비(갱신형)",
-          "targetDiseases": [
-            "I20-I25"
-          ],
-          "maxLimitByAge": {
-            "15-50": 20000000,
-            "51-70": 20000000,
-            "71-90": 10000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 최초계약일부터 1년 미만 시 50% 감액 지급"
-        },
-        {
-          "coverageId": "cov-caregiver-expense",
-          "name": "간병인사용질병입원비Ⅱ(갱신형)",
-          "targetDiseases": [
-            "전 질병"
-          ],
-          "maxLimitByAge": {
-            "15-50": 150000,
-            "51-70": 150000,
-            "71-90": 150000
-          },
-          "deductibleAndReduction": "1회 입원당 180일 한도, 사용금액이 1일당 7만원 미만인 경우 가입금액의 50% 지급"
-        }
-      ],
-      "analyzedAt": "2026-11-01T21:56:40.953Z"
-    },
-    "한화 더 경증 간편건강보험(연만기 갱신형) 무배당2604(간편고지형)": {
-      "fullName": "한화 더 경증 간편건강보험(연만기 갱신형) 무배당2604(간편고지형)",
-      "category": "상해/질병",
-      "status": "판매중",
-      "salesPeriod": "2026.04.01~현재",
-      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
-      "pdfUrls": {
-        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_01.pdf",
-        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_02.pdf",
-        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_03_1.pdf"
-      },
-      "coreBenefits": [
-        "암, 뇌혈관질환, 허혈성심장질환 등 주요 질병의 진단비와 수술비 보장",
-        "상해 및 질병 입원 시 필요한 간병인 지원 서비스 제공",
-        "중증질환 산정특례 대상 진단 시 진단비 및 치료비 지원",
-        "유병력자나 고령자도 가입 가능한 간편심사 보험"
-      ],
-      "premiumRange": "상품의 보장 담보 구성 및 연령에 따라 상이함 (월 3만원~6만원 수준)",
-      "recommendationFactor": "일반 심사 보험 가입이 어려운 유병력자 또는 고령자가 암, 뇌, 심장 질환을 대비하기 위한 상품입니다.",
-      "targetAge": {
-        "minAge": 15,
-        "maxAge": 90
-      },
-      "renewalType": "갱신형",
-      "examinationType": "간편고지(유병자)",
-      "simsaCriteria": "3.10.5",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "상해 또는 질병 장해지급률 80% 이상 발생 시",
-        "납입면제보장개시일 이후 '암' (기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정 시",
-        "납입면제보장개시일 이후 '뇌졸중' 진단 확정 시",
-        "납입면제보장개시일 이후 '급성심근경색증' 진단 확정 시",
-        "납입면제보장개시일 이후 '특정상해성뇌출혈' 진단 확정 시"
-      ],
-      "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타 사항에 따라 가입 금액이 제한되거나 인수가 불가능할 수 있음.",
-        "일부 특별약관은 세부 보장을 동시에 가입해야 하는 조건이 있음.",
-        "이륜자동차 운전 중 상해는 부담보 특별약관을 부가해야 할 수 있음."
-      ],
-      "coverageLimits": {
-        "generalCancer": "최대 5,000만원 (연령별 한도 상이)",
-        "similarCancer": "최대 1,000만원",
-        "cerebrovascular": "최대 2,000만원",
-        "ischemicHeart": "최대 2,000만원",
-        "caregiverExpenses": "일당 최대 15만원"
-      },
-      "productMetadata": {
-        "targetGender": "M/F",
-        "minAge": 15,
-        "maxAge": 90,
-        "isRenewal": true,
-        "isSimpleScreening": true,
-        "premiumIndexKrw": 45000
-      },
-      "underwritingRules": {
-        "eligibility": "유병력자 및 고령자 대상 간편심사형 보험",
-        "waiverOfPremium": [
-          "장해지급률 80% 이상 발생",
-          "암 진단 확정",
-          "뇌졸중 진단 확정",
-          "급성심근경색증 진단 확정",
-          "특정상해성뇌출혈 진단 확정"
-        ]
-      },
-      "coverages": [
-        {
-          "coverageId": "cov-cancer-general",
-          "name": "암(4대유사암제외)진단비",
-          "targetDiseases": [
-            "C00-C97"
-          ],
-          "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 30000000,
-            "61-90": 10000000
-          },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액지급"
-        },
-        {
-          "coverageId": "cov-cancer-similar",
-          "name": "4대유사암진단비",
-          "targetDiseases": [
-            "C44",
-            "C73",
-            "D00-D09",
-            "D37-D48"
-          ],
-          "maxLimitByAge": {
-            "0-40": 10000000,
-            "41-60": 5000000,
-            "61-90": 2000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액지급"
-        },
-        {
-          "coverageId": "cov-cerebrovascular",
-          "name": "뇌혈관질환진단비",
-          "targetDiseases": [
-            "I60-I69"
-          ],
-          "maxLimitByAge": {
-            "0-40": 20000000,
-            "41-60": 10000000,
-            "61-90": 5000000
-          },
-          "deductibleAndReduction": "90일 면책기간 적용(상품별 상이), 1년 미만 50% 감액지급"
-        },
-        {
-          "coverageId": "cov-ischemic-heart",
-          "name": "허혈성심장질환진단비",
-          "targetDiseases": [
-            "I20-I25"
-          ],
-          "maxLimitByAge": {
-            "0-40": 20000000,
-            "41-60": 10000000,
-            "61-90": 5000000
-          },
-          "deductibleAndReduction": "90일 면책기간 적용(상품별 상이), 1년 미만 50% 감액지급"
-        }
-      ],
-      "analyzedAt": "2026-11-01T21:59:05.078Z"
-    },
-    "한화 더 경증 간편건강보험(연만기 갱신형) 무배당2604(일반고지형)": {
-      "fullName": "한화 더 경증 간편건강보험(연만기 갱신형) 무배당2604(일반고지형)",
-      "category": "상해/질병",
-      "status": "판매중",
-      "salesPeriod": "2026.04.01~현재",
-      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
-      "pdfUrls": {
-        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_01.pdf",
-        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_02.pdf",
-        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_03_2.pdf"
-      },
-      "coreBenefits": [
-        "4대 유사암을 제외한 암 진단비 및 수술비 보장",
-        "뇌혈관 및 허혈성 심장질환 진단비와 수술비 보장",
-        "실질적 간병인 사용 비용 및 지원 서비스 제공",
-        "암, 뇌졸중, 급성심근경색증 등 특정 질병 진단 시 보험료 납입 면제"
-      ],
-      "premiumRange": "월 1만원~10만원 수준 (가입 조건 및 선택 특약에 따라 상이)",
-      "recommendationFactor": "유병력자 및 고령자도 간편한 고지 절차를 통해 주요 암 및 심뇌혈관 질환을 보장받고자 하는 고객",
-      "targetAge": {
-        "minAge": 15,
-        "maxAge": 90
-      },
-      "renewalType": "갱신형",
-      "examinationType": "간편고지(유병자)",
-      "simsaCriteria": "3.10.5",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "상해 또는 질병으로 인한 80% 이상 장해 상태",
-        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정",
-        "뇌졸중 진단 확정",
-        "급성심근경색증 진단 확정",
-        "특정상해성뇌출혈 진단 확정"
-      ],
-      "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타사항에 따라 가입금액 제한 또는 인수가 불가능할 수 있습니다.",
-        "일부 특정 질병은 가입 시 보장 제외 기간(면책기간) 및 감액 지급 기간이 적용됩니다.",
-        "갱신 시 기초율 변동(연령 증가, 기초율 변동 등)에 따라 보험료가 인상 또는 인하될 수 있습니다."
-      ],
-      "coverageLimits": {
-        "generalCancer": "최대 5,000만원 (가입 연령 및 담보별 차등 적용)",
-        "similarCancer": "최대 1,000만원",
-        "cerebrovascular": "최대 2,000만원",
-        "ischemicHeart": "최대 2,000만원",
-        "caregiverExpenses": "일당 최대 15만원"
-      },
-      "productMetadata": {
-        "targetGender": "M/F",
-        "minAge": 15,
-        "maxAge": 90,
-        "isRenewal": true,
-        "isSimpleScreening": true,
-        "premiumIndexKrw": 30000
-      },
-      "underwritingRules": {
-        "eligibility": "3개월 내 입원/수술 소견 없으며, 10년 내 입원/수술 이력 및 5년 내 중대질환 진단이 없는 경우 가입 가능",
-        "waiverOfPremium": [
-          "80% 이상 상해/질병 장해 상태",
           "암 진단",
           "뇌졸중 진단",
           "급성심근경색증 진단",
@@ -1273,6 +643,19 @@
           "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         },
         {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "D00-D48"
+          ],
+          "maxLimitByAge": {
+            "0-40": 10000000,
+            "41-60": 10000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
+        },
+        {
           "coverageId": "cov-cerebrovascular",
           "name": "뇌혈관질환진단비",
           "targetDiseases": [
@@ -1283,10 +666,570 @@
             "41-60": 20000000,
             "61-90": 10000000
           },
-          "deductibleAndReduction": "가입 후 1년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-ischemic-heart",
+          "name": "허혈성심장질환진단비",
+          "targetDiseases": [
+            "I20-I25"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T22:01:25.482Z"
+      "analyzedAt": "2026-12-02T15:03:19.319Z"
+    },
+    "한화 가정생활종합보험 무배당2604": {
+      "fullName": "한화 가정생활종합보험 무배당2604",
+      "category": "상해/질병",
+      "status": "판매중",
+      "salesPeriod": "2026.04.01~현재",
+      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
+      "pdfUrls": {
+        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/HOMELIFE(2604)_01.pdf",
+        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/HOMELIFE(2604)_02.pdf",
+        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/HOMELIFE(2604)_03.pdf"
+      },
+      "coreBenefits": [
+        "상해사고로 인한 골절 및 부목, 깁스 치료비 실손 보장",
+        "자동차 사고 시 부상등급 및 후유장해에 대한 보험료 환급 및 납입 지원",
+        "일상생활 중 발생한 배상책임 및 화재, 도난 등 재물손해 보장",
+        "일상생활 중 발생한 가전제품 고장 수리비용 실손 보장"
+      ],
+      "premiumRange": "3만원 수준",
+      "recommendationFactor": "가정 내 재물 손해 보장과 상해, 운전자 비용, 배상책임까지 종합적인 생활 위험을 대비하고자 하는 가입자",
+      "targetAge": {
+        "minAge": 0,
+        "maxAge": 80
+      },
+      "renewalType": "혼합형",
+      "examinationType": "일반고지(건강체)",
+      "simsaCriteria": "없음",
+      "hasPremiumWaiver": true,
+      "premiumWaiverCriteria": [
+        "상해로 인한 장해지급률 50% 이상 해당 시",
+        "자동차사고 부상등급표 상 1~5급 부상등급 판정 시"
+      ],
+      "underwritingNotes": [
+        "피보험자의 직업, 직무 및 건강상태에 따라 가입금액이 제한되거나 인수가 거절될 수 있음.",
+        "일부 담보는 특수건물이나 주택물건에 한하여 가입이 가능함.",
+        "골프용품손해 등 특정 담보는 보통약관 가입 나이 및 보험 기간에 따른 부가 제한이 있음."
+      ],
+      "coverageLimits": {
+        "generalCancer": "없음",
+        "similarCancer": "없음",
+        "cerebrovascular": "없음",
+        "ischemicHeart": "없음",
+        "caregiverExpenses": "일당 최대 7만원(간병인사용상해입원비Ⅱ 기준)"
+      },
+      "productMetadata": {
+        "targetGender": "M/F",
+        "minAge": 0,
+        "maxAge": 80,
+        "isRenewal": true,
+        "isSimpleScreening": false,
+        "premiumIndexKrw": 30000
+      },
+      "underwritingRules": {
+        "eligibility": "0세부터 80세까지 가입 가능하며 피보험자의 직업 및 건강상태에 따라 인수가 제한될 수 있음.",
+        "waiverOfPremium": [
+          "상해 50% 이상 후유장해 발생 시",
+          "자동차사고 부상등급(1~5급) 판정 시"
+        ]
+      },
+      "coverages": [
+        {
+          "coverageId": "cov-fracture-cast",
+          "name": "골절(치아파절제외)깁스치료비",
+          "targetDiseases": [
+            "S02-S92"
+          ],
+          "maxLimitByAge": {
+            "0-40": 5000000,
+            "41-60": 5000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "없음"
+        },
+        {
+          "coverageId": "cov-caregiver-expense",
+          "name": "간병인사용상해입원비Ⅱ",
+          "targetDiseases": [
+            "S00-T98"
+          ],
+          "maxLimitByAge": {
+            "0-40": 70000,
+            "41-60": 70000,
+            "61-90": 70000
+          },
+          "deductibleAndReduction": "1일당 간병인 사용금액이 7만원 미만인 경우 50% 지급"
+        }
+      ],
+      "analyzedAt": "2026-12-02T15:05:40.734Z"
+    },
+    "한화 건강쑥쑥 어린이보험 무배당2604": {
+      "fullName": "한화 건강쑥쑥 어린이보험 무배당2604",
+      "category": "상해/질병",
+      "status": "판매중",
+      "salesPeriod": "2026.04.01~현재",
+      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
+      "pdfUrls": {
+        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/ttok(2604)_01.pdf",
+        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/ttok(2604)_02.pdf",
+        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/ttok(2604)_03.pdf"
+      },
+      "coreBenefits": [
+        "태아부터 성인, 부양자까지 폭넓은 위험 보장",
+        "암, 뇌혈관, 심장질환 등 주요 질병 진단비 및 수술비 보장",
+        "계약전환제도를 통한 최대 100세까지 보장 연장 가능",
+        "다빈치로봇수술 및 간병인 지원 서비스 등 최신 의료 트렌드 반영"
+      ],
+      "premiumRange": "2만원 ~ 5만원 수준",
+      "recommendationFactor": "성장기 자녀부터 부양자까지 포괄적인 질병 및 상해 위험을 대비하고자 하는 가정",
+      "targetAge": {
+        "minAge": 0,
+        "maxAge": 90
+      },
+      "renewalType": "혼합형",
+      "examinationType": "간편고지(유병자)",
+      "simsaCriteria": "3.N.5",
+      "hasPremiumWaiver": true,
+      "premiumWaiverCriteria": [
+        "상해 또는 질병으로 인한 장해지급률 50% 이상인 경우",
+        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정 시",
+        "뇌혈관질환 진단 확정 시",
+        "심혈관질환 진단 확정 시",
+        "특정양성뇌종양 진단 확정 시",
+        "중대한 재생불량성빈혈 진단 확정 시",
+        "특정상해성뇌출혈 진단 확정 시",
+        "특정상해성장기손상 진단 확정 시",
+        "특정심장방실및전도장애 진단 확정 시"
+      ],
+      "underwritingNotes": [
+        "피보험자의 직업, 직무, 기타사항에 따라 보험가입금액이 제한되거나 인수가 불가능할 수 있음.",
+        "일부 특정 질병이나 신체부위는 보장제한부 인수 특별약관에 의해 제한될 수 있음.",
+        "태아 가입 시 선천이상에 대한 보장 여부가 약관별로 상이하므로 주의 필요."
+      ],
+      "coverageLimits": {
+        "generalCancer": "최대 1,000만원",
+        "similarCancer": "최대 100만원",
+        "cerebrovascular": "최대 300만원",
+        "ischemicHeart": "최대 300만원",
+        "caregiverExpenses": "일당 최대 7만원(간병인 지원시)"
+      },
+      "productMetadata": {
+        "targetGender": "M/F",
+        "minAge": 0,
+        "maxAge": 90,
+        "isRenewal": true,
+        "isSimpleScreening": true,
+        "premiumIndexKrw": 20000
+      },
+      "underwritingRules": {
+        "eligibility": "태아부터 90세까지 가입 가능하며, 간편고지 유형에 따라 심사 기준 상이함.",
+        "waiverOfPremium": [
+          "상해/질병 장해지급률 50% 이상",
+          "암 진단 확정",
+          "뇌혈관질환 진단 확정",
+          "심혈관질환 진단 확정",
+          "특정양성뇌종양 진단 확정",
+          "중대한 재생불량성빈혈 진단 확정",
+          "특정상해성뇌출혈 진단 확정",
+          "특정상해성장기손상 진단 확정",
+          "특정심장방실및전도장애 진단 확정"
+        ]
+      },
+      "coverages": [
+        {
+          "coverageId": "cov-cancer-general",
+          "name": "암(4대유사암제외)진단비",
+          "targetDiseases": [
+            "C00-C97"
+          ],
+          "maxLimitByAge": {
+            "0-40": 10000000,
+            "41-60": 10000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "보장개시일 이후(90일 면책) 보장, 1년 미만 진단 시 50% 지급"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "D01-D09",
+            "D37-D48"
+          ],
+          "maxLimitByAge": {
+            "0-40": 1000000,
+            "41-60": 1000000,
+            "61-90": 1000000
+          },
+          "deductibleAndReduction": "보장개시일 이후 보장"
+        },
+        {
+          "coverageId": "cov-cerebrovascular",
+          "name": "뇌혈관질환진단비",
+          "targetDiseases": [
+            "I60-I69",
+            "G45-G46"
+          ],
+          "maxLimitByAge": {
+            "0-40": 3000000,
+            "41-60": 3000000,
+            "61-90": 3000000
+          },
+          "deductibleAndReduction": "보장개시일 이후 보장"
+        },
+        {
+          "coverageId": "cov-ischemic-heart",
+          "name": "허혈성심장질환진단비",
+          "targetDiseases": [
+            "I20-I25"
+          ],
+          "maxLimitByAge": {
+            "0-40": 3000000,
+            "41-60": 3000000,
+            "61-90": 3000000
+          },
+          "deductibleAndReduction": "보장개시일 이후 보장"
+        }
+      ],
+      "analyzedAt": "2026-12-02T15:08:47.167Z"
+    },
+    "한화 굿밸런스종합보험(연만기 갱신형) 무배당2604": {
+      "fullName": "한화 굿밸런스종합보험(연만기 갱신형) 무배당2604",
+      "category": "상해/질병",
+      "status": "판매중",
+      "salesPeriod": "2026.04.01~현재",
+      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
+      "pdfUrls": {
+        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/GOODBAL(2604)_01.pdf",
+        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/GOODBAL(2604)_02.pdf",
+        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/GOODBAL(2604)_03.pdf"
+      },
+      "coreBenefits": [
+        "최대 100세까지 보장 가능한 종합 건강 보장 제공",
+        "암, 뇌혈관질환, 허혈성심장질환 등 3대 질병 진단비 및 수술비 보장",
+        "암, 뇌졸중, 급성심근경색증 등 8대 사유 발생 시 보험료 납입 면제",
+        "간병인 지원 서비스 및 다양한 특약을 통한 맞춤형 보장 설계"
+      ],
+      "premiumRange": "4만원 수준 (가입 예시 기준)",
+      "recommendationFactor": "종합적인 보장을 원하며 갱신을 통해 100세까지 안정적으로 보장받고자 하는 고객",
+      "targetAge": {
+        "minAge": 15,
+        "maxAge": 90
+      },
+      "renewalType": "갱신형",
+      "examinationType": "일반고지 및 간편고지 상품 혼합",
+      "simsaCriteria": "3.5.5, 3.10.5, 3.N.5 등 다수 간편고지 유형 존재",
+      "hasPremiumWaiver": true,
+      "premiumWaiverCriteria": [
+        "상해/질병 장해지급률 80% 이상 상태",
+        "암 진단확정(유사암 제외)",
+        "뇌졸중 진단확정",
+        "급성심근경색증 진단확정",
+        "말기간경화 진단확정",
+        "말기폐질환 진단확정",
+        "말기신부전증 진단확정"
+      ],
+      "underwritingNotes": [
+        "피보험자의 직업, 직무, 건강상태에 따라 가입금액이 제한되거나 인수가 거절될 수 있음.",
+        "일부 담보는 80세 또는 70세 만기까지만 보장될 수 있음.",
+        "특정신체부위나 질병에 대한 보장제한부 인수 특약 부가 가능."
+      ],
+      "coverageLimits": {
+        "generalCancer": "최대 2,000만원",
+        "similarCancer": "최대 100만원",
+        "cerebrovascular": "최대 2,000만원",
+        "ischemicHeart": "최대 2,000만원",
+        "caregiverExpenses": "없음"
+      },
+      "productMetadata": {
+        "targetGender": "M/F",
+        "minAge": 15,
+        "maxAge": 90,
+        "isRenewal": true,
+        "isSimpleScreening": true,
+        "premiumIndexKrw": 40000
+      },
+      "underwritingRules": {
+        "eligibility": "일상생활 중 발생하는 각종 위험을 보장하는 종합보험으로 15세부터 90세까지 가입 가능",
+        "waiverOfPremium": [
+          "상해/질병 장해지급률 80% 이상",
+          "암(유사암 제외)",
+          "뇌졸중",
+          "급성심근경색증",
+          "말기간경화",
+          "말기폐질환",
+          "말기신부전증"
+        ]
+      },
+      "coverages": [
+        {
+          "coverageId": "cov-cancer-general",
+          "name": "암(4대유사암제외)진단비",
+          "targetDiseases": [
+            "C00-C97"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 20000000
+          },
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-cerebrovascular",
+          "name": "뇌혈관질환진단비",
+          "targetDiseases": [
+            "I60-I69"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 20000000
+          },
+          "deductibleAndReduction": "가입 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-ischemic-heart",
+          "name": "허혈성심장질환진단비",
+          "targetDiseases": [
+            "I20-I25"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 20000000
+          },
+          "deductibleAndReduction": "가입 1년 미만 50% 감액"
+        }
+      ],
+      "analyzedAt": "2026-12-02T15:11:27.321Z"
+    },
+    "한화 더 경증 간편건강보험(연만기 갱신형) 무배당2604(간편고지형)": {
+      "fullName": "한화 더 경증 간편건강보험(연만기 갱신형) 무배당2604(간편고지형)",
+      "category": "상해/질병",
+      "status": "판매중",
+      "salesPeriod": "2026.04.01~현재",
+      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
+      "pdfUrls": {
+        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_01.pdf",
+        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_02.pdf",
+        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_03_1.pdf"
+      },
+      "coreBenefits": [
+        "상해 및 질병으로 인한 사망, 입원, 수술, 진단비 등 종합적인 보장 제공",
+        "뇌졸중, 급성심근경색증, 암 등 주요 성인병에 대한 폭넓은 진단 및 치료비 보장",
+        "간병인 사용 입원 및 간호·간병 통합 서비스에 대한 보장 지원"
+      ],
+      "premiumRange": "월납 6,536원부터 (기준: 1종, 1형, 40세 남자, 상해1급 기준)",
+      "recommendationFactor": "유병력자 및 고령자도 간편한 고지 절차를 통해 가입 가능한 건강보험",
+      "targetAge": {
+        "minAge": 15,
+        "maxAge": 90
+      },
+      "renewalType": "갱신형",
+      "examinationType": "간편고지(유병자)",
+      "simsaCriteria": "3.10.5",
+      "hasPremiumWaiver": true,
+      "premiumWaiverCriteria": [
+        "상해로 인한 80% 이상 후유장해",
+        "질병으로 인한 80% 이상 후유장해",
+        "암 진단 확정(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
+        "뇌졸중 진단 확정",
+        "급성심근경색증 진단 확정",
+        "특정상해성뇌출혈 진단 확정"
+      ],
+      "underwritingNotes": [
+        "피보험자의 직업, 직무, 기타 사항에 따라 가입금액이 제한되거나 인수가 거절될 수 있음.",
+        "일부 담보의 경우 특정 신체부위나 질병에 대한 보장이 제한될 수 있음.",
+        "갱신형 상품으로 나이 증가 및 기초율 변동에 따라 보험료가 인상될 수 있음."
+      ],
+      "coverageLimits": {
+        "generalCancer": "5,000만원",
+        "similarCancer": "1,000만원",
+        "cerebrovascular": "2,000만원",
+        "ischemicHeart": "2,000만원",
+        "caregiverExpenses": "일당 최대 15만원"
+      },
+      "productMetadata": {
+        "targetGender": "M/F",
+        "minAge": 15,
+        "maxAge": 90,
+        "isRenewal": true,
+        "isSimpleScreening": true,
+        "premiumIndexKrw": 6536
+      },
+      "underwritingRules": {
+        "eligibility": "유병력자나 고령자와 같은 일반심사보험 가입이 어려운 고객을 대상으로 간소화된 계약 전 알릴 의무 항목을 적용함.",
+        "waiverOfPremium": [
+          "상해/질병 장해지급률 80% 이상 상태",
+          "암 진단 확정(유사암 제외)",
+          "뇌졸중 진단 확정",
+          "급성심근경색증 진단 확정",
+          "특정상해성뇌출혈 진단 확정"
+        ]
+      },
+      "coverages": [
+        {
+          "coverageId": "cov-cancer-general",
+          "name": "암(4대유사암제외)진단비",
+          "targetDiseases": [
+            "C00-C97"
+          ],
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 30000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "보장개시일 이후 90일 면책, 1년 미만 50% 감액지급"
+        },
+        {
+          "coverageId": "cov-cerebrovascular",
+          "name": "뇌혈관질환진단비",
+          "targetDiseases": [
+            "I60-I69"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 15000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "보장개시일 이후 90일 면책, 1년 미만 50% 감액지급"
+        }
+      ],
+      "analyzedAt": "2026-12-02T15:15:31.238Z"
+    },
+    "한화 더 경증 간편건강보험(연만기 갱신형) 무배당2604(일반고지형)": {
+      "fullName": "한화 더 경증 간편건강보험(연만기 갱신형) 무배당2604(일반고지형)",
+      "category": "상해/질병",
+      "status": "판매중",
+      "salesPeriod": "2026.04.01~현재",
+      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
+      "pdfUrls": {
+        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_01.pdf",
+        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_02.pdf",
+        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_yeon(2604)_03_2.pdf"
+      },
+      "coreBenefits": [
+        "상해 및 질병으로 인한 사망, 입원, 수술, 진단비 등 폭넓은 보장 제공",
+        "유병력자 및 고령자를 위한 간편심사 가입 체계 운영",
+        "암, 뇌혈관질환, 허혈성심장질환 등 주요 질병에 대한 진단비 및 수술비 보장",
+        "간병인 지원 서비스 제공을 통한 입원 시 간병 부담 경감"
+      ],
+      "premiumRange": "6,536원 수준 (1종 1형, 남자 40세 기준 예시)",
+      "recommendationFactor": "유병력자나 고령자로 인해 일반 심사 보험 가입이 어려운 분들에게 적합한 상품입니다.",
+      "targetAge": {
+        "minAge": 15,
+        "maxAge": 90
+      },
+      "renewalType": "갱신형",
+      "examinationType": "간편고지(유병자)",
+      "simsaCriteria": "3.10.5",
+      "hasPremiumWaiver": true,
+      "premiumWaiverCriteria": [
+        "상해/질병 장해지급률 80% 이상 발생 시",
+        "납입면제보장개시일 이후 암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정 시",
+        "뇌졸중 진단 확정 시",
+        "급성심근경색증 진단 확정 시",
+        "특정상해성뇌출혈 진단 확정 시"
+      ],
+      "underwritingNotes": [
+        "피보험자의 직업, 직무, 기타 사항에 따라 가입 금액이 제한되거나 인수가 불가능할 수 있음.",
+        "일부 담보의 경우 세부 보장을 동시에 가입해야 하는 등의 가입 제한 사항이 존재함.",
+        "갱신 시 기초율 변동(연령 증가 등)에 따라 보험료가 인상 또는 인하될 수 있음."
+      ],
+      "coverageLimits": {
+        "generalCancer": "5,000만원",
+        "similarCancer": "1,000만원",
+        "cerebrovascular": "2,000만원",
+        "ischemicHeart": "2,000만원",
+        "caregiverExpenses": "일당 최대 15만원"
+      },
+      "productMetadata": {
+        "targetGender": "M/F",
+        "minAge": 15,
+        "maxAge": 90,
+        "isRenewal": true,
+        "isSimpleScreening": true,
+        "premiumIndexKrw": 6536
+      },
+      "underwritingRules": {
+        "eligibility": "유병력자나 고령자도 간편 심사를 통해 가입 가능하며, 직업/직무에 따라 가입 금액이 제한될 수 있습니다.",
+        "waiverOfPremium": [
+          "상해 80% 이상 후유장해",
+          "질병 80% 이상 후유장해",
+          "암(유사암 제외) 진단",
+          "뇌졸중 진단",
+          "급성심근경색증 진단",
+          "특정상해성뇌출혈 진단"
+        ]
+      },
+      "coverages": [
+        {
+          "coverageId": "cov-cancer-general",
+          "name": "암(4대유사암제외)진단비",
+          "targetDiseases": [
+            "C00-C97"
+          ],
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 50000000,
+            "61-90": 20000000
+          },
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "C44",
+            "C73",
+            "D00-D09",
+            "D37-D48"
+          ],
+          "maxLimitByAge": {
+            "0-40": 10000000,
+            "41-60": 10000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-cerebrovascular",
+          "name": "뇌혈관질환진단비",
+          "targetDiseases": [
+            "I60-I69"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-ischemic-heart",
+          "name": "허혈성심장질환진단비",
+          "targetDiseases": [
+            "I20-I25"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
+        }
+      ],
+      "analyzedAt": "2026-12-02T15:18:15.162Z"
     },
     "한화 더 경증 간편건강보험Ⅱ(세만기형) 무배당2604(간편고지형)": {
       "fullName": "한화 더 경증 간편건강보험Ⅱ(세만기형) 무배당2604(간편고지형)",
@@ -1300,37 +1243,38 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_se_2(2604)_03_1.pdf"
       },
       "coreBenefits": [
-        "유병력자 및 고령자도 간편한 심사를 통해 암, 뇌, 심장 질환 보장 가능",
-        "다양한 항암 치료 기술(표적항암제, 양성자, 중입자 등)에 대한 집중 보장",
-        "간병인 지원 서비스 또는 사용 입원비 지원으로 입원 치료비 부담 완화",
-        "무사고 시 저렴한 보험료의 일반 심사 보험으로 계약 전환 가능"
+        "주요 암 보장 (4대 유사암 제외)",
+        "뇌/심혈관 질환 진단비",
+        "간병인 비용 지원",
+        "간편고지 심사로 유병력자 또는 고령자도 가입 가능"
       ],
-      "premiumRange": "남자 50세 기준 8만원대 수준 (상품요약서 136페이지 기준)",
-      "recommendationFactor": "건강검진 부담을 줄이고 유병력자나 고령자도 암, 뇌, 심장 질환 등 핵심 보장을 희망하는 고객",
+      "premiumRange": "10만원~15만원 수준",
+      "recommendationFactor": "만성질환자, 고령자, 유병력자에게 유리한 간편고지 심사",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
       "renewalType": "갱신형",
-      "examinationType": "간편고지(유병자)",
-      "simsaCriteria": "3.10.5, 3.8.5, 3.6.5",
+      "examinationType": "간편고지",
+      "simsaCriteria": "3.2.5, 3.N.5 (예: 3.10.5, 3.8.5, 3.6.5 등)",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "상해 또는 질병으로 장해지급률 80% 이상 장해 상태가 된 경우",
-        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정 시",
-        "뇌졸중 진단 확정 시",
-        "급성심근경색증 진단 확정 시"
+        "상해로 장해 80% 이상 발생 시",
+        "질병으로 장해 80% 이상 발생 시",
+        "납입면제 개시일 이후 암 (기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 시",
+        "뇌졸중으로 진단 시",
+        "급성심근경색증으로 진단 시"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타 사항에 따라 가입 금액이 제한되거나 인수가 불가능할 수 있음.",
-        "일반계약심사를 통하여 일반고지 상품을 가입한 후 3개월 이내에 간편고지 상품으로 전환 시 건강상태를 재심사함."
+        "직업, 운전, 원동기장치 자전거 사용 등 고지 의무 위반 시 계약 해지 또는 보장 제한될 수 있음.",
+        "간편고지 상품은 일반고지 상품 대비 보험료가 할증될 수 있음."
       ],
       "coverageLimits": {
-        "generalCancer": "최대 1,000만원 (상품요약서 예시 기준)",
-        "similarCancer": "최대 100만원 (상품요약서 예시 기준)",
-        "cerebrovascular": "최대 200만원 (상품요약서 예시 기준)",
-        "ischemicHeart": "최대 200만원 (상품요약서 예시 기준)",
-        "caregiverExpenses": "일당 최대 15만원 수준 (세부보장별 차등)"
+        "generalCancer": "최대 5,000만원 (이후 연령별 차등)",
+        "similarCancer": "최대 2,000만원",
+        "cerebrovascular": "최대 2,000만원",
+        "ischemicHeart": "최대 2,000만원",
+        "caregiverExpenses": "일당 최대 15만원"
       },
       "productMetadata": {
         "targetGender": "M/F",
@@ -1338,75 +1282,80 @@
         "maxAge": 90,
         "isRenewal": true,
         "isSimpleScreening": true,
-        "premiumIndexKrw": 88717
+        "premiumIndexKrw": 30000
       },
       "underwritingRules": {
-        "eligibility": "유병력자 및 고령자도 간편심사를 통해 가입 가능하며 직업/직무 등에 따라 제한이 있을 수 있음.",
+        "eligibility": "만 15세부터 최대 90세까지 가입 가능하며, 간편고지 유형에 따라 인수 조건이 상이함.",
         "waiverOfPremium": [
-          "상해 80% 이상 장해",
-          "질병 80% 이상 장해",
-          "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
-          "뇌졸중",
-          "급성심근경색증"
+          "암 (기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 시",
+          "뇌졸중 진단 시",
+          "급성심근경색증 진단 시",
+          "상해로 장해 80% 이상 발생 시",
+          "질병으로 장해 80% 이상 발생 시"
         ]
       },
       "coverages": [
         {
           "coverageId": "cov-cancer-general",
-          "name": "암(4대유사암제외)진단비(간편)",
+          "name": "암 진단비 (4대 유사암 제외)",
+          "targetDiseases": [
+            "C00-C97"
+          ],
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 30000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "처음 90일 면책 기간 적용, 최초 계약 후 1년 미만 50% 감액 지급"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "암 진단비 (유사암)",
           "targetDiseases": [
             "C00-C97"
           ],
           "maxLimitByAge": {
             "0-40": 10000000,
             "41-60": 10000000,
-            "61-90": 10000000
+            "61-90": 5000000
           },
-          "deductibleAndReduction": "보장개시일 이후 진단 시 100% 지급, 1년 미만 50% 감액지급"
-        },
-        {
-          "coverageId": "cov-cancer-similar",
-          "name": "4대유사암진단비(간편)",
-          "targetDiseases": [
-            "D05",
-            "D44.0",
-            "D00-D09"
-          ],
-          "maxLimitByAge": {
-            "0-40": 1000000,
-            "41-60": 1000000,
-            "61-90": 1000000
-          },
-          "deductibleAndReduction": "보장개시일 이후 진단 시 100% 지급, 1년 미만 50% 감액지급"
+          "deductibleAndReduction": "최초 90일 면책 기간 적용, 최초 계약 후 1년 미만 50% 감액 지급"
         },
         {
           "coverageId": "cov-cerebrovascular",
-          "name": "뇌혈관질환진단비(간편)",
+          "name": "뇌혈관질환 진단비",
           "targetDiseases": [
             "I60-I69"
           ],
           "maxLimitByAge": {
-            "0-40": 2000000,
-            "41-60": 2000000,
-            "61-90": 2000000
+            "0-40": 20000000,
+            "41-60": 10000000,
+            "61-90": 5000000
           },
-          "deductibleAndReduction": "보장개시일 이후 진단 시 100% 지급, 1년 미만 50% 감액지급"
+          "deductibleAndReduction": "최초 90일 면책 기간 적용, 최초 계약 후 1년 미만 50% 감액 지급"
         },
         {
           "coverageId": "cov-ischemic-heart",
-          "name": "허혈성심장질환진단비(간편)",
+          "name": "허혈성심장질환 진단비",
           "targetDiseases": [
             "I20-I25"
           ],
           "maxLimitByAge": {
-            "0-40": 2000000,
-            "41-60": 2000000,
-            "61-90": 2000000
+            "0-40": 20000000,
+            "41-60": 10000000,
+            "61-90": 5000000
           },
-          "deductibleAndReduction": "보장개시일 이후 진단 시 100% 지급, 1년 미만 50% 감액지급"
+          "deductibleAndReduction": "최초 90일 면책 기간 적용, 최초 계약 후 1년 미만 50% 감액 지급"
+        },
+        {
+          "coverageId": "cov-caregiver-expense",
+          "name": "간병인사용입원비II (1일이상180일한도)",
+          "targetDiseases": [],
+          "maxLimitByAge": {},
+          "deductibleAndReduction": "일당 7만원 미만 시 50%, 일당 7만원 이상 시 100% 지급 (계약일로부터 1년 미만 시 50% 지급)"
         }
       ],
-      "analyzedAt": "2026-11-01T22:04:18.784Z"
+      "analyzedAt": "2026-12-02T15:23:53.276Z"
     },
     "한화 더 경증 간편건강보험Ⅱ(세만기형) 무배당2604(일반고지형)": {
       "fullName": "한화 더 경증 간편건강보험Ⅱ(세만기형) 무배당2604(일반고지형)",
@@ -1420,38 +1369,38 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/3ten55_se_2(2604)_03_2.pdf"
       },
       "coreBenefits": [
-        "암, 뇌혈관질환, 허혈성심장질환 등 주요 3대 질병 진단비 보장",
-        "상해 및 질병으로 인한 입원 및 수술 비용 보장",
-        "간병인 사용 비용 및 입원 지원금 보장",
-        "유병력자 및 고령자를 위한 간편심사 가입 가능"
+        "암, 뇌혈관질환, 허혈성심장질환 등 주요 질병의 진단비를 보장합니다.",
+        "입원 시 간병인 지원 서비스 또는 간병인 사용 비용을 보장합니다.",
+        "암, 심뇌혈관질환 진단 시 납입면제 제도를 통해 보험료 부담을 경감합니다.",
+        "유병력자와 고령자를 위한 간편고지 심사를 통해 가입 편의성을 제공합니다."
       ],
-      "premiumRange": "연령 및 선택 특약에 따라 3~10만원대 수준",
-      "recommendationFactor": "유병력자나 고령자로 일반 심사 보험 가입이 어려운 분들에게 적합",
+      "premiumRange": "사용자의 연령, 성별, 가입 플랜(종류) 및 특약 구성에 따라 상이하며, 기준 예시로 100세만기 20년납 남자 50세 상해1급 기준 월 88,717원입니다.",
+      "recommendationFactor": "유병력자, 고령자 등 일반 심사 보험 가입이 어려운 고객에게 추천합니다.",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
-      "renewalType": "갱신형",
+      "renewalType": "혼합형",
       "examinationType": "간편고지(유병자)",
-      "simsaCriteria": "3.10.5, 385, 365 등 다양한 간편고지 유형 존재",
+      "simsaCriteria": "3.10.5, 3.8.5, 3.6.5",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "암 진단 시(유사암 제외)",
-        "뇌졸중 진단 시",
-        "급성심근경색증 진단 시",
-        "상해 또는 질병으로 장해지급률 80% 이상 된 경우"
+        "상해/질병 장해지급률 80% 이상 발생 시",
+        "암 진단 확정 시 (유사암 제외)",
+        "뇌졸중 진단 확정 시",
+        "급성심근경색증 진단 확정 시"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타 사항에 따라 보험가입금액이 제한되거나 인수가 불가능할 수 있음.",
-        "일부 담보의 경우 특정 질병이나 특정 신체부위에 대해 보장제한(부담보)이 적용될 수 있음.",
-        "갱신형 계약의 경우 갱신 시점에 기초율 적용으로 보험료가 인상 또는 인하될 수 있음."
+        "피보험자의 직업, 직무, 기타 사항으로 인해 보험가입금액이 제한되거나 인수가 불가능할 수 있습니다.",
+        "경우에 따라 건강진단 결과를 요구할 수 있습니다.",
+        "가입 후 3개월 이내 일반고지 상품으로 전환을 원할 경우 건강상태 재심사가 필요합니다."
       ],
       "coverageLimits": {
-        "generalCancer": "최대 1,000만원",
-        "similarCancer": "최대 100만원",
-        "cerebrovascular": "최대 200만원",
-        "ischemicHeart": "최대 200만원",
-        "caregiverExpenses": "일당 최대 15만원"
+        "generalCancer": "1,000만원",
+        "similarCancer": "100만원",
+        "cerebrovascular": "200만원",
+        "ischemicHeart": "200만원",
+        "caregiverExpenses": "일당 7만원 초과 시 세부보장 가입금액의 100% 지급"
       },
       "productMetadata": {
         "targetGender": "M/F",
@@ -1459,16 +1408,16 @@
         "maxAge": 90,
         "isRenewal": true,
         "isSimpleScreening": true,
-        "premiumIndexKrw": 50000
+        "premiumIndexKrw": 88717
       },
       "underwritingRules": {
-        "eligibility": "유병력자나 고령자도 간편심사를 통해 가입 가능한 상품",
+        "eligibility": "유병력자 및 고령자도 간편한 고지 항목을 통해 가입 가능함.",
         "waiverOfPremium": [
-          "암 진단(유사암 제외)",
-          "뇌졸중 진단",
-          "급성심근경색증 진단",
-          "상해 80% 이상 장해",
-          "질병 80% 이상 장해"
+          "상해 80% 이상 후유장해",
+          "질병 80% 이상 후유장해",
+          "암 진단확정 (기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
+          "뇌졸중 진단확정",
+          "급성심근경색증 진단확정"
         ]
       },
       "coverages": [
@@ -1486,6 +1435,19 @@
           "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         },
         {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "D00-D09"
+          ],
+          "maxLimitByAge": {
+            "0-40": 1000000,
+            "41-60": 1000000,
+            "61-90": 1000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
+        },
+        {
           "coverageId": "cov-cerebrovascular",
           "name": "뇌혈관질환진단비",
           "targetDiseases": [
@@ -1496,7 +1458,7 @@
             "41-60": 2000000,
             "61-90": 2000000
           },
-          "deductibleAndReduction": "가입 후 1년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-ischemic-heart",
@@ -1509,10 +1471,10 @@
             "41-60": 2000000,
             "61-90": 2000000
           },
-          "deductibleAndReduction": "가입 후 1년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T22:08:18.522Z"
+      "analyzedAt": "2026-12-02T15:27:12.763Z"
     },
     "한화 더건강한 0540 종합보험 무배당": {
       "fullName": "한화 더건강한 0540 종합보험 무배당",
@@ -1526,42 +1488,40 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/THE0540_03.pdf"
       },
       "coreBenefits": [
-        "암, 뇌혈관질환, 허혈성심장질환 등 주요 질병 진단비 및 수술비 보장",
-        "상해 및 질병으로 인한 중환자실 입원비 및 입원일당 보장",
-        "간병인 사용/지원 서비스 및 암 특정 치료비 보장",
-        "납입 면제 제도를 통해 보험사고 시 보험료 부담 완화"
+        "암, 뇌혈관질환, 허혈성심장질환 등 주요 3대 질병 진단 시 보장",
+        "상해 및 질병으로 인한 후유장해 보장",
+        "상해 및 질병으로 인한 중환자실 입원 및 간병인 지원 서비스 제공",
+        "다양한 수술비 및 치료비 보장을 통한 의료비 부담 완화"
       ],
-      "premiumRange": "상품 유형과 가입 담보 구성에 따라 다양하나, 기준 가입 예시에서 5만원 수준",
-      "recommendationFactor": "질병 진단, 입원, 간병까지 포괄적인 위험 보장을 원하는 자녀 및 성인 가입자",
+      "premiumRange": "가입 조건 및 담보 구성에 따라 상이함 (월 3만원 ~ 10만원대 수준)",
+      "recommendationFactor": "자녀부터 성인까지 종합적인 질병 및 상해 위험을 대비하고자 하는 모든 연령층",
       "targetAge": {
         "minAge": 5,
         "maxAge": 90
       },
-      "renewalType": "혼합형",
-      "examinationType": "일반고지 및 간편고지",
-      "simsaCriteria": "3.N.5, 3.5.5 등 다수 간편고지형 운영",
+      "renewalType": "혼합형 (갱신형 및 비갱신형 혼합)",
+      "examinationType": "일반고지 또는 간편고지(유병자)",
+      "simsaCriteria": "3.10.5, 3.5.5, 3.6.5, 3.8.5 등 다양",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "상해/질병 장해 지급률 50% 이상",
-        "암(유사암 제외) 진단",
-        "뇌혈관질환 진단",
-        "허혈성심장질환 진단",
-        "특정양성뇌종양 진단",
-        "중대한 재생불량성빈혈 진단",
-        "특정상해성뇌출혈 진단(2종)",
-        "상해/질병으로 중환자실 2일 이상 입원"
+        "상해 또는 질병으로 인한 장해지급률 50% 이상 장해상태",
+        "암(유사암 제외) 진단확정",
+        "뇌혈관질환 진단확정",
+        "허혈성심장질환 진단확정",
+        "특정양성뇌종양 진단확정",
+        "중대한 재생불량성빈혈 진단확정",
+        "상해 또는 질병으로 중환자실 2일 이상 입원"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타 사항에 따라 가입금액 제한 또는 인수 거절 가능",
-        "건강진단 결과에 따라 인수 여부 결정 가능",
-        "의무가입 특별약관(납입면제대상 보장 등) 필수 부가"
+        "피보험자의 직업, 직무 및 건강상태에 따라 가입금액 제한 또는 인수가 거절될 수 있음",
+        "일부 담보는 가입나이 및 특정 요건에 따라 가입이 제한되거나 불가능할 수 있음"
       ],
       "coverageLimits": {
         "generalCancer": "최대 1억 원",
-        "similarCancer": "최대 1,000만원",
-        "cerebrovascular": "최대 2,000만원",
-        "ischemicHeart": "최대 2,000만원",
-        "caregiverExpenses": "일당 최대 15만원"
+        "similarCancer": "최대 2,000만 원",
+        "cerebrovascular": "최대 5,000만 원",
+        "ischemicHeart": "최대 5,000만 원",
+        "caregiverExpenses": "연간 200만 원 이상 사용 시 보장 (단계별 차등)"
       },
       "productMetadata": {
         "targetGender": "M/F",
@@ -1572,31 +1532,30 @@
         "premiumIndexKrw": 50000
       },
       "underwritingRules": {
-        "eligibility": "가입나이 범위 내 피보험자의 건강상태, 직업/직무 등에 따라 인수 여부 결정",
+        "eligibility": "5세부터 90세까지 가입 가능하며 건강상태 및 직무에 따라 제한이 있을 수 있음",
         "waiverOfPremium": [
-          "장해지급률 50% 이상",
-          "암(유사암 제외) 진단",
+          "상해/질병 장해지급률 50% 이상",
+          "암(유사암제외) 진단",
           "뇌혈관질환 진단",
           "허혈성심장질환 진단",
           "특정양성뇌종양 진단",
           "중대한 재생불량성빈혈 진단",
-          "특정상해성뇌출혈 진단",
-          "중환자실 2일 이상 입원"
+          "상해/질병 중환자실 2일 이상 입원"
         ]
       },
       "coverages": [
         {
           "coverageId": "cov-cancer-general",
-          "name": "암(4대유사암제외)진단비",
+          "name": "암(유사암제외)진단비",
           "targetDiseases": [
             "C00-C97"
           ],
           "maxLimitByAge": {
             "0-40": 100000000,
             "41-60": 50000000,
-            "61-90": 20000000
+            "61-90": 30000000
           },
-          "deductibleAndReduction": "보장개시일 이후 90일 면책, 1년 미만 50% 감액"
+          "deductibleAndReduction": "보장개시일 이후 진단 시 지급(15세 이상 계약일로부터 90일 경과 후), 1년 미만 진단 시 50% 지급"
         },
         {
           "coverageId": "cov-cerebrovascular",
@@ -1605,14 +1564,14 @@
             "I60-I69"
           ],
           "maxLimitByAge": {
-            "0-40": 20000000,
-            "41-60": 10000000,
-            "61-90": 5000000
+            "0-40": 50000000,
+            "41-60": 30000000,
+            "61-90": 20000000
           },
-          "deductibleAndReduction": "가입 후 1년 미만 50% 감액"
+          "deductibleAndReduction": "최초 1회 한하여 지급"
         }
       ],
-      "analyzedAt": "2026-11-01T22:10:55.690Z"
+      "analyzedAt": "2026-12-02T15:30:01.200Z"
     },
     "한화 더건강한 한아름종합보험 무배당2604": {
       "fullName": "한화 더건강한 한아름종합보험 무배당2604",
@@ -1626,38 +1585,41 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_thehan(2604)_03.pdf"
       },
       "coreBenefits": [
-        "암, 뇌혈관질환, 허혈성심장질환 등 주요 3대 질병 진단비 및 수술비 집중 보장",
-        "입원 시 간병인 지원 서비스 또는 간병인 사용 비용 보장",
-        "납입 면제 제도 운영으로 보험료 납입 부담 완화",
-        "무사고 시 가입 후 계약전환 제도를 통한 보험료 절감 혜택"
+        "암, 뇌혈관질환, 허혈성심장질환 등 주요 3대 질병을 든든하게 보장합니다.",
+        "갱신형 및 비갱신형 특약을 통해 다양한 위험에 대해 맞춤형 보장이 가능합니다.",
+        "간병인 지원 및 입원비 보장을 통해 간병비 부담을 완화해 드립니다.",
+        "무사고 시 계약전환 제도를 통해 더 유리한 조건으로 전환할 수 있습니다."
       ],
-      "premiumRange": "가입자의 연령, 성별, 건강 상태 및 가입 담보 구성에 따라 3만원에서 10만원대 이상까지 다양함",
-      "recommendationFactor": "보장 자산의 범위를 넓히고, 가입 후 무사고 시 보험료를 낮출 수 있는 유연한 설계를 원하는 건강체 및 유병자 모두에게 추천",
+      "premiumRange": "가입 조건에 따라 상이하며 약 3~10만원대 수준",
+      "recommendationFactor": "종합적인 위험 보장과 무사고 계약전환을 통해 보험료 절감 효과를 기대하는 사용자에게 추천합니다.",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
-      "renewalType": "혼합형(갱신형 특약과 비갱신형 기본계약 등이 혼합 구성 가능)",
-      "examinationType": "일반고지(건강체) 및 간편고지(유병자)",
-      "simsaCriteria": "3.5.5, 3.10.5, 3N5 등 상품 종별로 다양함",
+      "renewalType": "혼합형",
+      "examinationType": "일반고지 및 간편고지(유병자) 모두 운영",
+      "simsaCriteria": "3.5.5, 3.4.5, 3.3.5, 3.2.5, 3.1.5, 3.N.5 등 다수 간편고지 유형 운영",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "상해 또는 질병으로 장해지급률 80% 이상 장해 상태가 된 경우",
-        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)으로 진단확정된 경우",
-        "뇌졸중 또는 급성심근경색증으로 진단확정된 경우",
-        "말기간경화, 말기폐질환, 말기신부전증으로 진단확정된 경우"
+        "상해 또는 질병 장해지급률 80% 이상 발생 시",
+        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 시",
+        "뇌졸중 진단 시",
+        "급성심근경색증 진단 시",
+        "말기간경화 진단 시",
+        "말기폐질환 진단 시",
+        "말기신부전증 진단 시"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타사항에 따라 보험가입금액이 제한되거나 인수가 불가능할 수 있음",
-        "경우에 따라서는 건강진단 결과를 요구할 수 있음",
-        "갱신 시점에 연령 증가 및 과거 경험 통계에 따라 보험료가 인상될 수 있음"
+        "피보험자의 직업, 직무, 건강 상태에 따라 보험 가입 금액이 제한되거나 인수가 거절될 수 있습니다.",
+        "특정 신체부위 및 질병 보장제한부 인수 조건부 가입이 발생할 수 있습니다.",
+        "보험계약 체결 시 청약 전 알릴 의무를 위반할 경우 계약 해지 및 보장 제한이 발생할 수 있습니다."
       ],
       "coverageLimits": {
-        "generalCancer": "최대 1,000만원 (가입종류 및 담보 구성에 따라 상이)",
-        "similarCancer": "최대 500만원",
-        "cerebrovascular": "최대 1,000만원",
-        "ischemicHeart": "최대 1,000만원",
-        "caregiverExpenses": "연간 최대 2,000만원 한도(지원금 연간 사용액에 따라 차등 지급)"
+        "generalCancer": "최대 5,000만원",
+        "similarCancer": "최대 1,000만원",
+        "cerebrovascular": "최대 2,000만원",
+        "ischemicHeart": "최대 2,000만원",
+        "caregiverExpenses": "일당 최대 15만원(간병인 지원 및 비용 지급 합산 기준)"
       },
       "productMetadata": {
         "targetGender": "M/F",
@@ -1668,13 +1630,16 @@
         "premiumIndexKrw": 50000
       },
       "underwritingRules": {
-        "eligibility": "만 15세부터 90세까지 가입 가능하며, 가입자의 건강 상태 및 고지 유형에 따라 심사 기준이 결정됨",
+        "eligibility": "만 15세부터 90세까지 가입 가능하며 건강상태 및 직무에 따라 제한될 수 있음",
         "waiverOfPremium": [
-          "상해/질병 장해지급률 80% 이상",
-          "암 진단(유사암 제외)",
-          "뇌졸중 진단",
-          "급성심근경색증 진단",
-          "말기 질환(간경화, 폐질환, 신부전증) 진단"
+          "상해 80% 이상 장해",
+          "질병 80% 이상 장해",
+          "암(유사암 제외)",
+          "뇌졸중",
+          "급성심근경색증",
+          "말기간경화",
+          "말기폐질환",
+          "말기신부전증"
         ]
       },
       "coverages": [
@@ -1685,11 +1650,40 @@
             "C00-C97"
           ],
           "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 30000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "보장개시일 이후 90일 면책기간 적용, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "C44",
+            "D01",
+            "D05",
+            "D06",
+            "D07",
+            "D37",
+            "D38",
+            "D39",
+            "D40",
+            "D41",
+            "D42",
+            "D43",
+            "D44",
+            "D45",
+            "D46",
+            "D47",
+            "D48"
+          ],
+          "maxLimitByAge": {
             "0-40": 10000000,
             "41-60": 10000000,
             "61-90": 5000000
           },
-          "deductibleAndReduction": "보장개시일 이후 보장, 1년 미만 진단 시 50% 감액 지급"
+          "deductibleAndReduction": "1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-cerebrovascular",
@@ -1698,14 +1692,27 @@
             "I60-I69"
           ],
           "maxLimitByAge": {
-            "0-40": 10000000,
-            "41-60": 10000000,
-            "61-90": 5000000
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 10000000
           },
-          "deductibleAndReduction": "1년 미만 진단 시 50% 감액 지급"
+          "deductibleAndReduction": "1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-ischemic-heart",
+          "name": "허혈성심장질환진단비",
+          "targetDiseases": [
+            "I20-I25"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "1년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T22:13:27.377Z"
+      "analyzedAt": "2026-12-02T15:32:46.862Z"
     },
     "한화 세이프단체보험 무배당2604": {
       "fullName": "한화 세이프단체보험 무배당2604",
@@ -1719,50 +1726,45 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/safe(2604)_03.pdf"
       },
       "coreBenefits": [
-        "상해 80% 이상 후유장해 및 다양한 상해 사고 보장",
-        "암, 뇌졸중, 급성심근경색증 등 주요 질병 진단비 보장",
-        "운전자 사고 관련 법률비용 및 형사합의금 실손 보장"
+        "상해 및 질병으로 인한 후유장해 발생 시 보장",
+        "암, 뇌졸중, 급성심근경색증 등 주요 질병 진단비 및 수술비 보장",
+        "운전자 사고 관련 법률비용 및 형사합의금 실손 보장",
+        "입원 시 입원비 및 중환자실 입원비 보장"
       ],
-      "premiumRange": "단체보험 특성상 단체 규모와 보장 내용에 따라 상이함",
-      "recommendationFactor": "동일 단체 소속 10인 이상 근로자 및 구성원의 위험 보장 및 단체 복지 목적",
+      "premiumRange": "단체 구성원 및 담보 구성에 따라 상이함 (별도 산출)",
+      "recommendationFactor": "동일한 단체에 소속된 5인 이상의 근로자 및 구성원이 단체로 가입 시 보험료 할인 혜택 제공",
       "targetAge": {
         "minAge": 0,
-        "maxAge": 80
+        "maxAge": 70
       },
-      "renewalType": "혼합형",
+      "renewalType": "비갱신형",
       "examinationType": "일반고지(건강체)",
       "simsaCriteria": "없음",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "상해 80% 이상 후유장해",
-        "질병 80% 이상 후유장해"
-      ],
+      "hasPremiumWaiver": false,
+      "premiumWaiverCriteria": [],
       "underwritingNotes": [
-        "직업, 직무, 건강상태에 따라 가입금액 제한 또는 가입 불가능 가능",
-        "단체보험 계약으로 피보험자 5인 이상 구성 필수",
-        "특정 신체부위나 질병에 대해 보장제한부 인수 특별약관 적용 가능"
+        "동일한 단체에 소속된 5인 이상 피보험자로 구성되어야 가입 가능",
+        "직무, 건강상태에 따라 가입금액 제한 또는 가입이 불가능할 수 있음",
+        "운전 중 사고 관련 담보는 이륜자동차 운전 여부 등에 따라 가입 인수 제한"
       ],
       "coverageLimits": {
-        "generalCancer": "개인당 2억원 이내 (질병사망 관련 특별약관 합산 한도)",
-        "similarCancer": "별도 한도 명시 없음 (사업방법서 참조)",
-        "cerebrovascular": "별도 한도 명시 없음 (사업방법서 참조)",
-        "ischemicHeart": "별도 한도 명시 없음 (사업방법서 참조)",
+        "generalCancer": "암(4대유사암제외)진단비 개인당 최대 2억원",
+        "similarCancer": "4대유사암진단비 최대 가입 한도 개인당 2억원 이내",
+        "cerebrovascular": "뇌졸중진단비 상품별 한도 확인 필요",
+        "ischemicHeart": "급성심근경색증진단비 상품별 한도 확인 필요",
         "caregiverExpenses": "없음"
       },
       "productMetadata": {
         "targetGender": "M/F",
         "minAge": 0,
-        "maxAge": 80,
-        "isRenewal": true,
+        "maxAge": 70,
+        "isRenewal": false,
         "isSimpleScreening": false,
         "premiumIndexKrw": 0
       },
       "underwritingRules": {
-        "eligibility": "단체 구성원 5인 이상이며 일괄 관리가 가능한 단체 소속 피보험자",
-        "waiverOfPremium": [
-          "상해 80% 이상 후유장해",
-          "질병 80% 이상 후유장해"
-        ]
+        "eligibility": "동일 단체 구성원 5인 이상이 하나의 계약으로 가입",
+        "waiverOfPremium": []
       },
       "coverages": [
         {
@@ -1776,7 +1778,7 @@
             "41-60": 200000000,
             "61-90": 200000000
           },
-          "deductibleAndReduction": "90일 면책기간, 1년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간, 1년 미만 시 50% 지급"
         },
         {
           "coverageId": "cov-cerebrovascular",
@@ -1789,7 +1791,7 @@
             "41-60": 200000000,
             "61-90": 200000000
           },
-          "deductibleAndReduction": "1년 미만 50% 감액"
+          "deductibleAndReduction": "1년 미만 시 50% 지급"
         },
         {
           "coverageId": "cov-ischemic-heart",
@@ -1802,10 +1804,10 @@
             "41-60": 200000000,
             "61-90": 200000000
           },
-          "deductibleAndReduction": "1년 미만 50% 감액"
+          "deductibleAndReduction": "1년 미만 시 50% 지급"
         }
       ],
-      "analyzedAt": "2026-11-01T22:15:52.903Z"
+      "analyzedAt": "2026-12-02T15:36:02.618Z"
     },
     "한화 시그니처 여성 간편건강보험4.0 무배당2604(간편고지형)": {
       "fullName": "한화 시그니처 여성 간편건강보험4.0 무배당2604(간편고지형)",
@@ -1819,45 +1821,41 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/WOMAN_3N5_4.0(2604)_03_1.pdf"
       },
       "coreBenefits": [
-        "다양한 질병 및 상해에 대한 폭넓은 보장",
-        "간편고지 심사로 유병력자 및 고령자도 가입 용이",
-        "암 진단 시 해약환급금 일부 지급형 선택 가능",
-        "일부 보장 항목의 보험료 납입 면제 혜택 제공"
+        "다양한 질병 및 상해에 대한 진단, 수술, 입원 보장",
+        "간편고지 제도를 통해 유병력자도 가입 가능",
+        "특약 선택을 통해 원하는 보장 강화 가능",
+        "납입 면제 기능으로 납입 부담 완화"
       ],
-      "premiumRange": "10만원 ~ 30만원대 (종 및 보장내용에 따라 상이)",
-      "recommendationFactor": "간편고지로 가입이 용이하여 유병력자나 고령자에게 적합",
+      "premiumRange": "3만원 수준",
+      "recommendationFactor": "간편고지로 병력이 있어도 보험 가입 가능",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
       "renewalType": "갱신형",
       "examinationType": "간편고지",
-      "simsaCriteria": [
-        "3.1.1",
-        "3.2.5",
-        "3.N.5"
-      ],
+      "simsaCriteria": "3.1.1, 3.2.5, 3.N.5",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "암으로 진단확정된 경우(\"기타피부암\", \"갑상선암\", \"제자리암\" 및 \"경계성종양\" 제외)",
-        "뇌졸중으로 진단확정된 경우",
-        "급성심근경색증으로 진단확정된 경우",
-        "상해로 장해분류표에서 정한 장해지급률이 80%이상에 해당하는 장해상태가 된 경우",
-        "질병으로 장해분류표에서 정한 장해지급률이 80%이상에 해당하는 장해상태가 된 경우"
+        "암 진단 확정 (기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
+        "뇌졸중 진단 확정",
+        "급성심근경색증 진단 확정",
+        "상해 80% 이상 후유장해",
+        "질병 80% 이상 후유장해"
       ],
       "underwritingNotes": [
-        "직업 급수에 따른 인수 제한이 있을 수 있습니다.",
-        "특정 질병에 대한 고지 의무 위반 시 계약 해지 또는 보장 제한이 있을 수 있습니다."
+        "계약 전 알릴 의무 위반 시 계약 해지 또는 보험금 지급 거절될 수 있음.",
+        "고지의무 위반 시 계약이 해지되거나 보험금 지급이 제한될 수 있음."
       ],
       "coverageLimits": {
-        "generalCancer": "없음",
-        "similarCancer": "100만원",
-        "cerebrovascular": "100만원",
-        "ischemicHeart": "100만원",
-        "caregiverExpenses": "일당 최대 15만원 (종별 상이)"
+        "generalCancer": 50000000,
+        "similarCancer": 10000000,
+        "cerebrovascular": 20000000,
+        "ischemicHeart": 20000000,
+        "caregiverExpenses": "일당 최대 15만원"
       },
       "productMetadata": {
-        "targetGender": "F/M",
+        "targetGender": "F",
         "minAge": 15,
         "maxAge": 90,
         "isRenewal": true,
@@ -1884,49 +1882,76 @@
       "coverages": [
         {
           "coverageId": "cov-cancer-general",
-          "name": "암 진단비",
+          "name": "암 진단비(주계약)",
           "targetDiseases": [
-            "C00-C97"
+            "C00-C96"
           ],
-          "maxLimitByAge": null,
-          "deductibleAndReduction": "보장개시일로부터 1년 미만 50% 감액, 1년 이후 100% 지급 (일부 종은 해약환급금 50% 적용)"
+          "maxLimitByAge": {
+            "0-15": 0,
+            "16-44": 50000000,
+            "45-54": 45000000,
+            "55-65": 30000000,
+            "66-90": 10000000
+          },
+          "deductibleAndReduction": "면책기간 90일, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-cancer-similar",
-          "name": "유사암 진단비",
+          "name": "기타 피부암, 갑상선암, 제자리암, 경계성종양 진단비",
           "targetDiseases": [
-            "C00-D48"
+            "C44",
+            "C73",
+            "D05",
+            "D48.6"
           ],
-          "maxLimitByAge": null,
-          "deductibleAndReduction": "보장개시일로부터 1년 미만 50% 감액, 1년 이후 100% 지급 (일부 종은 해약환급금 50% 적용)"
+          "maxLimitByAge": {
+            "0-15": 0,
+            "16-44": 10000000,
+            "45-54": 10000000,
+            "55-65": 5000000,
+            "66-90": 5000000
+          },
+          "deductibleAndReduction": "면책기간 90일, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-cerebrovascular",
-          "name": "뇌혈관질환 진단비",
+          "name": "뇌혈관질환진단비",
           "targetDiseases": [
             "I60-I69"
           ],
-          "maxLimitByAge": null,
-          "deductibleAndReduction": "90일 면책기간 적용"
+          "maxLimitByAge": {
+            "0-15": 0,
+            "16-44": 20000000,
+            "45-54": 20000000,
+            "55-65": 10000000,
+            "66-90": 10000000
+          },
+          "deductibleAndReduction": "면책기간 1년, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-ischemic-heart",
-          "name": "허혈성심장질환 진단비",
+          "name": "허혈성심장질환진단비",
           "targetDiseases": [
             "I20-I25"
           ],
-          "maxLimitByAge": null,
-          "deductibleAndReduction": "90일 면책기간 적용"
+          "maxLimitByAge": {
+            "0-15": 0,
+            "16-44": 20000000,
+            "45-54": 20000000,
+            "55-65": 10000000,
+            "66-90": 10000000
+          },
+          "deductibleAndReduction": "면책기간 1년, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-caregiver-expense",
           "name": "간병인사용입원생활비",
-          "targetDiseases": null,
+          "targetDiseases": [],
           "maxLimitByAge": null,
-          "deductibleAndReduction": "일 10만원 (일부 종은 50% 감액)"
+          "deductibleAndReduction": "일당 최대 15만원, 1년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T22:19:36.680Z"
+      "analyzedAt": "2026-12-02T15:40:22.709Z"
     },
     "한화 시그니처 여성 간편건강보험4.0 무배당2604(일반고지형)": {
       "fullName": "한화 시그니처 여성 간편건강보험4.0 무배당2604(일반고지형)",
@@ -1940,42 +1965,39 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/WOMAN_3N5_4.0(2604)_03_2.pdf"
       },
       "coreBenefits": [
-        "다양한 진단비 보장 (암, 유사암, 뇌혈관, 심혈관 질환 등)",
-        "입원/수술/통원 등 폭넓은 치료비 보장",
-        "간병인 지원 서비스 제공 (일부 보장)",
-        "간편고지 또는 일반고지 선택 가능"
+        "주요 암 진단 시 보장",
+        "뇌혈관 질환 및 허혈성 심장 질환 진단 시 보장",
+        "여성 특정 질환에 대한 진단비 및 수술비 보장",
+        "간병인 사용 시 입원 생활비 보장"
       ],
-      "premiumRange": "월 3만원~5만원대",
-      "recommendationFactor": "간편고지 상품으로 유병자 및 고령자도 가입 용이, 다양한 생활 관련 보장",
+      "premiumRange": "월 3만원 수준",
+      "recommendationFactor": "간편 고지 심사로 유병력자 및 고령자도 비교적 쉽게 가입 가능",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
       "renewalType": "갱신형",
       "examinationType": "간편고지",
-      "simsaCriteria": [
-        "3.1.1",
-        "3.2.5",
-        "3.N.5"
-      ],
+      "simsaCriteria": "3.1.1, 3.2.5, 3.N.5",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "암 진단 시",
-        "뇌졸중 진단 시",
-        "급성심근경색증 진단 시",
-        "장해분류표상 장해지급률 80% 이상에 해당하는 장해 상태 시"
+        "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정 시",
+        "뇌졸중 진단 확정 시",
+        "급성심근경색증 진단 확정 시",
+        "장해분류표 상 장해지급률 80% 이상 발생 시 (상해/질병)",
+        "갑상선암 진단 확정 후 수술 시"
       ],
       "underwritingNotes": [
-        "보험료는 건강등급에 따라 차등 적용될 수 있습니다.",
-        "간편고지형 가입 시 일반고지형 대비 보험료 할증이 있을 수 있습니다.",
-        "갱신 시 보험료가 인상될 수 있습니다."
+        "건강체 대비 보험료가 할증될 수 있음.",
+        "간편고지 상품은 유병력자, 고령자 등 일반심사 보험 가입이 어려운 피보험자 대상.",
+        "특정 보장의 경우 연령별 가입 한도 제한 존재."
       ],
       "coverageLimits": {
-        "generalCancer": "50세 이하 최대 5,000만원",
-        "similarCancer": "최대 1,000만원",
-        "cerebrovascular": "최대 2,000만원",
-        "ischemicHeart": "최대 2,000만원",
-        "caregiverExpenses": "일당 최대 15만원 (요양병원제외 기준, 180일 한도)"
+        "generalCancer": "암(4대유사암제외)진단비 최대 100만원 (모든 종, 모든 연령대)",
+        "similarCancer": "4대유사암진단비 최대 100만원 (모든 종, 모든 연령대)",
+        "cerebrovascular": "뇌혈관질환진단비 최대 200만원 (모든 종, 모든 연령대)",
+        "ischemicHeart": "허혈성심장질환진단비 최대 200만원 (모든 종, 모든 연령대)",
+        "caregiverExpenses": "간병인사용입원생활비(요양병원제외) 최대 10만원 (1일당)"
       },
       "productMetadata": {
         "targetGender": "F",
@@ -1986,20 +2008,47 @@
         "premiumIndexKrw": 30000
       },
       "underwritingRules": {
-        "eligibility": "여성 피보험자, 15세~90세, 간편고지 또는 일반고지 선택 가능",
+        "eligibility": "표적항암약물허가치료 및 특정면역항암약물허가치료는 약관에서 정한 질병 및 치료에 한해 보장하며, 의사의 진단 및 처방이 필요함.",
         "waiverOfPremium": [
-          "암 진단 시",
-          "뇌졸중 진단 시",
-          "급성심근경색증 진단 시",
-          "장해분류표상 장해지급률 80% 이상에 해당하는 장해 상태 시"
+          "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단 확정 시 (단, 2종, 7종, 8종, 12종, 14종, 16종, 17종, 18종, 24종, 25종, 26종은 납입 완료 후 50% 지급)",
+          "뇌졸중 진단 확정 시",
+          "급성심근경색증 진단 확정 시",
+          "장해분류표상 장해지급률 80% 이상 발생 시 (상해/질병)",
+          "갑상선암 진단 후 수술 시"
         ]
       },
       "coverages": [
         {
           "coverageId": "cov-cancer-general",
-          "name": "암진단비II",
+          "name": "암(4대유사암제외)진단비",
           "targetDiseases": [
-            "C00-C96"
+            "C00-C97"
+          ],
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 30000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액 (단, 갱신형 특별약관은 100% 지급)"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "C00-C97"
+          ],
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 30000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액 (단, 갱신형 특별약관은 100% 지급)"
+        },
+        {
+          "coverageId": "cov-cerebrovascular",
+          "name": "뇌혈관질환진단비",
+          "targetDiseases": [
+            "I60-I69"
           ],
           "maxLimitByAge": {
             "0-40": 50000000,
@@ -2009,44 +2058,27 @@
           "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         },
         {
-          "coverageId": "cov-cancer-similar",
-          "name": "암(4대 유사암) 진단비",
-          "targetDiseases": [
-            "C00-C96"
-          ],
-          "maxLimitByAge": {},
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
-        },
-        {
-          "coverageId": "cov-cerebrovascular",
-          "name": "뇌졸중진단비",
-          "targetDiseases": [
-            "I60-I69"
-          ],
-          "maxLimitByAge": {},
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
-        },
-        {
           "coverageId": "cov-ischemic-heart",
           "name": "허혈성심장질환진단비",
           "targetDiseases": [
             "I20-I25"
           ],
-          "maxLimitByAge": {},
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 30000000,
+            "61-90": 10000000
+          },
           "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-caregiver-expense",
-          "name": "간병인사용입원생활비Ⅱ",
+          "name": "간병인사용입원생활비",
           "targetDiseases": [],
-          "maxLimitByAge": {
-            "0-60": 150000,
-            "61-90": 50000
-          },
-          "deductibleAndReduction": "일 1회 지급, 180일 한도"
+          "maxLimitByAge": null,
+          "deductibleAndReduction": "일 1만원, 1일당 보험가입금액 (회사가 정한 기준에 따라 지급)"
         }
       ],
-      "analyzedAt": "2026-11-01T22:23:10.547Z"
+      "analyzedAt": "2026-12-02T15:42:49.936Z"
     },
     "한화 시그니처 여성 건강보험4.0 무배당2604": {
       "fullName": "한화 시그니처 여성 건강보험4.0 무배당2604",
@@ -2060,40 +2092,41 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/WOMAN_4.0(2604)_03.pdf"
       },
       "coreBenefits": [
-        "여성에게 특화된 암, 뇌혈관, 허혈성 심장질환 등 주요 질병 진단비 및 수술비 보장",
-        "납입면제 및 납입유예 제도를 통한 보험료 납입 부담 완화 및 계약 유지 지원",
-        "표적항암약물허가치료 등 최신 암 치료 기법 보장",
-        "갱신형 및 비갱신형 특약을 조합하여 개인 맞춤형 설계 가능"
+        "암, 뇌혈관질환, 허혈성심장질환 등 주요 여성 질병에 대한 진단비 보장",
+        "여성 특화 질환(자궁, 유방, 갑상선 등)에 대한 로봇수술비 및 치료비 지원",
+        "간병인 지원 서비스 또는 간병인 사용 입원비 보장",
+        "갱신형 및 비갱신형 선택 가능 및 납입면제 제도로 보험료 납입 부담 완화"
       ],
-      "premiumRange": "3만원 수준 (1종 일반고지형 40세 여성 기준 월납보험료 예시)",
-      "recommendationFactor": "암, 뇌, 심장 등 3대 질병 보장을 강화하고 납입면제 및 무사고 계약전환 제도를 활용하려는 여성",
+      "premiumRange": "3만원 수준 (1종 일반고지형 기준)",
+      "recommendationFactor": "여성 질환에 대한 집중적인 보장과 간병 지원이 필요한 사용자 및 유병력자 대상 다양한 간편고지 플랜 선택 가능",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
       "renewalType": "혼합형",
-      "examinationType": "일반고지(건강체) 또는 간편고지(유병자)",
-      "simsaCriteria": "3.5.5, 3.4.5, 3.3.5, 3.2.5, 3.1.5, 3.10.5, 3.8.5, 3.6.5 등 다양한 고지유형 존재",
+      "examinationType": "일반고지 및 간편고지 선택 가능",
+      "simsaCriteria": "3.10.5, 3.5.5, 3.N.5 등 종별 상이함",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "암 진단 시(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
-        "뇌혈관질환 진단 시",
-        "허혈성심장질환 진단 시",
-        "상해 또는 질병으로 인한 장해지급률 50% 이상 장해상태",
-        "갑상선암 진단 후 직접 치료 목적 수술 시",
-        "출산 시(1년 납입면제 사유)"
+        "암(기타피부암, 갑상선암, 제자리암 및 경계성종양 제외) 진단 확정",
+        "뇌혈관질환 진단 확정",
+        "허혈성심장질환 진단 확정",
+        "상해 또는 질병으로 장해지급률 50% 또는 80% 이상에 해당하는 장해상태",
+        "갑상선암 진단 확정 후 직접적인 치료 목적 수술",
+        "상해 또는 질병으로 중환자실 입원",
+        "출산"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 건강상태에 따라 가입금액 제한 또는 인수가 불가능할 수 있음.",
-        "일부 담보의 경우 특정 신체부위 및 질병에 대한 보장 제한부 인수가 적용될 수 있음.",
-        "여성전용보험으로 피보험자는 여성만 가능(계약자는 남녀 모두 가능)."
+        "여성 전용 상품으로 피보험자는 여성만 가입 가능",
+        "직업, 직무, 건강상태에 따라 가입금액 제한 또는 인수가 불가능할 수 있음",
+        "기왕증이 있거나 가입 기준에 부합하지 않는 경우 특별조건부 인수(할증) 가능"
       ],
       "coverageLimits": {
         "generalCancer": "최대 5,000만원",
-        "similarCancer": "최대 100만원",
-        "cerebrovascular": "최대 200만원",
-        "ischemicHeart": "최대 200만원",
-        "caregiverExpenses": "일당 최대 보험가입금액 한도"
+        "similarCancer": "최대 1,000만원",
+        "cerebrovascular": "최대 2,000만원",
+        "ischemicHeart": "최대 2,000만원",
+        "caregiverExpenses": "일당 최대 15만원(간병인 지원 등 조합에 따라 상이)"
       },
       "productMetadata": {
         "targetGender": "F",
@@ -2104,13 +2137,136 @@
         "premiumIndexKrw": 30000
       },
       "underwritingRules": {
-        "eligibility": "가입나이 만 15세~90세(담보별 상이) 여성 전용 건강보험으로 직업/직무 등에 따른 인수 제한이 있을 수 있음.",
+        "eligibility": "만 15세부터 90세까지의 여성이며, 일반고지 또는 간편고지 심사 기준 충족 시 가입 가능",
         "waiverOfPremium": [
-          "암 진단",
+          "암 진단 확정",
+          "뇌혈관질환 진단 확정",
+          "허혈성심장질환 진단 확정",
+          "장해지급률 50% 또는 80% 이상 장해상태",
+          "출산"
+        ]
+      },
+      "coverages": [
+        {
+          "coverageId": "cov-cancer-general",
+          "name": "암(4대유사암제외)진단비",
+          "targetDiseases": [
+            "C00-C97"
+          ],
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 50000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "보장개시일 이후 90일 면책기간 적용, 1년 미만 시 50% 감액"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "D05",
+            "D06",
+            "D07"
+          ],
+          "maxLimitByAge": {
+            "0-40": 10000000,
+            "41-60": 10000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "가입 시점별 차등, 계약일로부터 1년 미만 시 50% 감액"
+        },
+        {
+          "coverageId": "cov-cerebrovascular",
+          "name": "뇌혈관질환진단비",
+          "targetDiseases": [
+            "I60-I67"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "가입 1년 미만 시 50% 감액"
+        },
+        {
+          "coverageId": "cov-ischemic-heart",
+          "name": "허혈성심장질환진단비",
+          "targetDiseases": [
+            "I20-I25"
+          ],
+          "maxLimitByAge": {
+            "0-40": 20000000,
+            "41-60": 20000000,
+            "61-90": 5000000
+          },
+          "deductibleAndReduction": "가입 1년 미만 시 50% 감액"
+        }
+      ],
+      "analyzedAt": "2026-12-02T15:45:39.223Z"
+    },
+    "한화 시그니처 여성 건강보험4.0(건강관리형) 무배당2604": {
+      "fullName": "한화 시그니처 여성 건강보험4.0(건강관리형) 무배당2604",
+      "category": "상해/질병",
+      "status": "판매중",
+      "salesPeriod": "2026.04.01~현재",
+      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
+      "pdfUrls": {
+        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/WOMAN_4.0(CARE)(2604)_01.pdf",
+        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/WOMAN_4.0(CARE)(2604)_02.pdf",
+        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/WOMAN_4.0(CARE)(2604)_03.pdf"
+      },
+      "coreBenefits": [
+        "암, 뇌혈관질환, 허혈성심장질환 등 주요 여성 질환에 대한 집중 보장",
+        "난임 지원금 및 임신/출산 관련 지원금 및 입원비 보장",
+        "암 치료 시 표적항암약물허가치료 및 항암방사선 치료비 지원",
+        "간병인 사용 시 입원생활비 지원 및 간병인 지원 서비스 제공"
+      ],
+      "premiumRange": "3만원 수준",
+      "recommendationFactor": "여성 특화 질환 보장과 임신/출산 관련 특약, 간병 보장까지 고려하는 여성 고객에게 적합",
+      "targetAge": {
+        "minAge": 15,
+        "maxAge": 90
+      },
+      "renewalType": "혼합형",
+      "examinationType": "일반고지(건강체)",
+      "simsaCriteria": "없음",
+      "hasPremiumWaiver": true,
+      "premiumWaiverCriteria": [
+        "암 진단 시(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)",
+        "뇌혈관질환 진단 시",
+        "허혈성심장질환 진단 시",
+        "상해 또는 질병으로 인한 장해지급률 50% 이상인 경우",
+        "갑상선암 진단 후 직접적인 치료 목적으로 수술한 경우",
+        "출산 시(조건부)"
+      ],
+      "underwritingNotes": [
+        "여성전용보험으로 피보험자는 여성만 가입 가능",
+        "피보험자의 직업, 직무, 건강진단 결과에 따라 가입금액 제한 또는 인수 거절 가능",
+        "일부 암 관련 특약은 1년 미만 진단 시 가입금액의 50% 지급"
+      ],
+      "coverageLimits": {
+        "generalCancer": "최대 5,000만원",
+        "similarCancer": "최대 100만원",
+        "cerebrovascular": "최대 200만원",
+        "ischemicHeart": "최대 200만원",
+        "caregiverExpenses": "일당 최대 보험가입금액"
+      },
+      "productMetadata": {
+        "targetGender": "F",
+        "minAge": 15,
+        "maxAge": 90,
+        "isRenewal": true,
+        "isSimpleScreening": false,
+        "premiumIndexKrw": 30000
+      },
+      "underwritingRules": {
+        "eligibility": "피보험자는 여성이어야 하며, 상품별 심사 기준에 따라 가입 가능 여부가 결정됨",
+        "waiverOfPremium": [
+          "암 진단(제외암종 있음)",
           "뇌혈관질환 진단",
           "허혈성심장질환 진단",
-          "상해/질병 장해지급률 50% 이상",
-          "갑상선암 진단 후 수술",
+          "장해지급률 50% 이상",
+          "갑상선암 수술",
           "출산"
         ]
       },
@@ -2126,132 +2282,7 @@
             "41-60": 50000000,
             "61-90": 50000000
           },
-          "deductibleAndReduction": "보장개시일 90일 면책, 1년 미만 시 50% 감액"
-        },
-        {
-          "coverageId": "cov-cancer-similar",
-          "name": "4대유사암진단비",
-          "targetDiseases": [
-            "D05",
-            "D07",
-            "D34",
-            "D44.0"
-          ],
-          "maxLimitByAge": {
-            "0-40": 1000000,
-            "41-60": 1000000,
-            "61-90": 1000000
-          },
-          "deductibleAndReduction": "최초 1회 한, 1년 미만 시 50% 감액"
-        },
-        {
-          "coverageId": "cov-cerebrovascular",
-          "name": "뇌혈관질환진단비",
-          "targetDiseases": [
-            "I60-I69"
-          ],
-          "maxLimitByAge": {
-            "0-40": 2000000,
-            "41-60": 2000000,
-            "61-90": 2000000
-          },
-          "deductibleAndReduction": "최초 1회 한, 1년 미만 시 50% 감액"
-        },
-        {
-          "coverageId": "cov-ischemic-heart",
-          "name": "허혈성심장질환진단비",
-          "targetDiseases": [
-            "I20-I25"
-          ],
-          "maxLimitByAge": {
-            "0-40": 2000000,
-            "41-60": 2000000,
-            "61-90": 2000000
-          },
-          "deductibleAndReduction": "최초 1회 한, 1년 미만 시 50% 감액"
-        }
-      ],
-      "analyzedAt": "2026-11-01T22:26:12.214Z"
-    },
-    "한화 시그니처 여성 건강보험4.0(건강관리형) 무배당2604": {
-      "fullName": "한화 시그니처 여성 건강보험4.0(건강관리형) 무배당2604",
-      "category": "상해/질병",
-      "status": "판매중",
-      "salesPeriod": "2026.04.01~현재",
-      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
-      "pdfUrls": {
-        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/WOMAN_4.0(CARE)(2604)_01.pdf",
-        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/WOMAN_4.0(CARE)(2604)_02.pdf",
-        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/WOMAN_4.0(CARE)(2604)_03.pdf"
-      },
-      "coreBenefits": [
-        "여성에게 특화된 암, 뇌혈관, 허혈성 심장질환 등 주요 질병 보장",
-        "갱신형 및 비갱신형 특약을 조합하여 필요한 보장 설계 가능",
-        "암 진단 시 항암 방사선/약물 치료 및 표적항암치료비 지원",
-        "간병인 지원 또는 간병인 사용 입원비 특약 가입 가능"
-      ],
-      "premiumRange": "3만원 수준 (1종 일반고지형 기준)",
-      "recommendationFactor": "여성 특화 질병 보장과 간병 지원 서비스가 필요한 건강 관리형 사용자층",
-      "targetAge": {
-        "minAge": 15,
-        "maxAge": 90
-      },
-      "renewalType": "갱신형",
-      "examinationType": "일반고지(건강체) 또는 간편고지(유병자)",
-      "simsaCriteria": "3.N.5, 3.5.5, 3.10.5 등 상품별로 상이함",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "암 진단 (유사암 제외)",
-        "뇌혈관질환 진단",
-        "허혈성심장질환 진단",
-        "상해 또는 질병으로 50% 이상 후유장해 발생",
-        "갑상선암 진단 후 직접적인 치료 목적 수술 시",
-        "상해 또는 질병으로 중환자실 입원 시"
-      ],
-      "underwritingNotes": [
-        "피보험자의 직업, 직무, 건강상태에 따라 가입금액 제한 또는 인수가 불가능할 수 있음.",
-        "일부 담보는 1년 이내 입원 또는 수술 여부 등 과거 병력 확인이 필요할 수 있음.",
-        "여성전용보험으로 피보험자는 여성만 가입 가능함."
-      ],
-      "coverageLimits": {
-        "generalCancer": "최대 5,000만원",
-        "similarCancer": "최대 1,000만원",
-        "cerebrovascular": "최대 2,000만원",
-        "ischemicHeart": "최대 2,000만원",
-        "caregiverExpenses": "일당 최대 보험가입금액 한도 내 지급"
-      },
-      "productMetadata": {
-        "targetGender": "F",
-        "minAge": 15,
-        "maxAge": 90,
-        "isRenewal": true,
-        "isSimpleScreening": false,
-        "premiumIndexKrw": 30000
-      },
-      "underwritingRules": {
-        "eligibility": "여성 피보험자 가입 가능하며 직업/직무/건강상태에 따라 심사 후 승인 여부 결정",
-        "waiverOfPremium": [
-          "암(유사암 제외)",
-          "뇌혈관질환",
-          "허혈성심장질환",
-          "50% 이상 후유장해",
-          "갑상선암 치료 목적 수술",
-          "중환자실 입원"
-        ]
-      },
-      "coverages": [
-        {
-          "coverageId": "cov-cancer-general",
-          "name": "암(4대유사암제외)진단비",
-          "targetDiseases": [
-            "C00-C97"
-          ],
-          "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 50000000,
-            "61-90": 50000000
-          },
-          "deductibleAndReduction": "보장개시일 이후 진단 시 전액 지급, 계약일로부터 1년 미만 시 50% 감액 지급"
+          "deductibleAndReduction": "보장개시일 이후 진단확정 시 지급, 1년 미만 진단 시 50% 감액"
         },
         {
           "coverageId": "cov-cancer-similar",
@@ -2259,15 +2290,14 @@
           "targetDiseases": [
             "D05",
             "D06",
-            "D34",
-            "D44.0"
+            "D07"
           ],
           "maxLimitByAge": {
-            "0-40": 10000000,
-            "41-60": 10000000,
-            "61-90": 10000000
+            "0-40": 1000000,
+            "41-60": 1000000,
+            "61-90": 1000000
           },
-          "deductibleAndReduction": "각 세부보장별 최초 1회에 한하여 지급, 계약일로부터 1년 미만 시 50% 감액 지급"
+          "deductibleAndReduction": "최초 1회 한하여 지급, 1년 미만 진단 시 50% 감액"
         },
         {
           "coverageId": "cov-cerebrovascular",
@@ -2276,11 +2306,11 @@
             "I60-I67"
           ],
           "maxLimitByAge": {
-            "0-40": 20000000,
-            "41-60": 20000000,
-            "61-90": 20000000
+            "0-40": 2000000,
+            "41-60": 2000000,
+            "61-90": 2000000
           },
-          "deductibleAndReduction": "최초 1회에 한하여 지급, 계약일로부터 1년 미만 시 50% 감액 지급"
+          "deductibleAndReduction": "최초 1회 한하여 지급, 1년 미만 진단 시 50% 감액"
         },
         {
           "coverageId": "cov-ischemic-heart",
@@ -2289,14 +2319,14 @@
             "I20-I25"
           ],
           "maxLimitByAge": {
-            "0-40": 20000000,
-            "41-60": 20000000,
-            "61-90": 20000000
+            "0-40": 2000000,
+            "41-60": 2000000,
+            "61-90": 2000000
           },
-          "deductibleAndReduction": "최초 1회에 한하여 지급, 계약일로부터 1년 미만 시 50% 감액 지급"
+          "deductibleAndReduction": "최초 1회 한하여 지급, 1년 미만 진단 시 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T22:28:53.885Z"
+      "analyzedAt": "2026-12-02T15:48:18.747Z"
     },
     "한화 운전자상해보험 무배당2604": {
       "fullName": "한화 운전자상해보험 무배당2604",
@@ -2311,36 +2341,36 @@
       },
       "coreBenefits": [
         "상해 사고로 인한 사망 및 후유장해 보장",
-        "교통사고 처리 비용(변호사 선임비용, 벌금) 보장",
-        "입원 시 간병인 지원 서비스 제공",
-        "자동차 사고 부상 치료비 보장"
+        "입원일당, 벌금, 자동차사고 변호사 선임비용 등 운전자 비용손해 집중 보장",
+        "교통사고 부상 발생 시 부상등급에 따라 보험금 지급",
+        "간병인 지원 서비스 및 전환용 특약을 통한 치료비 보장"
       ],
-      "premiumRange": "1만원대~3만원 수준",
-      "recommendationFactor": "운전자, 상해 보장 및 간병인 지원 서비스가 필요한 사용자",
+      "premiumRange": "1만원 수준부터 가입 가능",
+      "recommendationFactor": "운전자를 위한 법적 비용(벌금, 변호사 선임비 등)과 상해 사고로 인한 치료비를 동시에 보장받고자 하는 분",
       "targetAge": {
         "minAge": 0,
         "maxAge": 90
       },
-      "renewalType": "혼합형",
+      "renewalType": "갱신형",
       "examinationType": "간편고지(유병자)",
-      "simsaCriteria": "3.N.5",
+      "simsaCriteria": "3.5.5, 3.4.5, 3.3.5, 3.2.5, 3.1.5 등 다양한 간편고지 유형 존재",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "상해 50% 이상 후유장해 진단 시",
-        "특정상해성뇌출혈 진단 시",
-        "특정상해성장기손상 진단 시"
+        "상해 사고로 인한 50% 이상 후유장해 진단 시",
+        "특정상해성 뇌출혈 진단 시",
+        "특정상해성 장기손상 진단 시"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타 사항으로 인해 인수 제한 가능",
-        "간병인 지원 서비스는 제휴업체 계약 조건에 따라 변경될 수 있음",
-        "운전자 관련 특약은 자동차 운전 중 사고를 보장 범위로 한정함"
+        "피보험자의 직업, 직무, 기타사항으로 인해 보험가입금액이 제한되거나 인수가 불가능할 수 있음.",
+        "일부 특약은 특정 나이 또는 특정 직업군에 대해서만 가입이 가능함.",
+        "건강진단 결과를 요구할 수 있으며 가입 시기에 따라 인수 기준이 달라질 수 있음."
       ],
       "coverageLimits": {
         "generalCancer": "없음",
         "similarCancer": "없음",
         "cerebrovascular": "없음",
         "ischemicHeart": "없음",
-        "caregiverExpenses": "일당 최대 7만원(간병인 지원비용 한도)"
+        "caregiverExpenses": "일당 최대 보험가입금액 한도"
       },
       "productMetadata": {
         "targetGender": "M/F",
@@ -2351,42 +2381,29 @@
         "premiumIndexKrw": 10000
       },
       "underwritingRules": {
-        "eligibility": "피보험자의 직업 및 직무 등에 따라 보험 가입이 제한될 수 있습니다.",
+        "eligibility": "상해 사고 위험에 노출된 운전자 및 일반 상해 보장을 원하는 피보험자 본인",
         "waiverOfPremium": [
-          "상해 50% 이상 후유장해",
-          "특정상해성뇌출혈 진단",
-          "특정상해성장기손상 진단"
+          "상해 50% 이상 후유장해 진단",
+          "특정상해성 뇌출혈 진단",
+          "특정상해성 장기손상 진단"
         ]
       },
       "coverages": [
         {
-          "coverageId": "cov-traffic-accident-injury",
-          "name": "자동차사고부상발생금(1-7급)",
-          "targetDiseases": [
-            "S00-S99"
-          ],
-          "maxLimitByAge": {
-            "0-40": 30000000,
-            "41-60": 30000000,
-            "61-90": 30000000
-          },
-          "deductibleAndReduction": "면책기간 없음, 지급기준에 따라 단일 지급"
-        },
-        {
           "coverageId": "cov-caregiver-expense",
-          "name": "간병인사용상해입원비Ⅱ",
+          "name": "간병인지원상해입원비",
           "targetDiseases": [
             "S00-S99"
           ],
           "maxLimitByAge": {
-            "0-40": 70000,
-            "41-60": 70000,
-            "61-90": 70000
+            "0-40": 0,
+            "41-60": 0,
+            "61-90": 0
           },
-          "deductibleAndReduction": "1회 입원당 180일 한도"
+          "deductibleAndReduction": "1일 이상 입원 시 보장, 1회 입원당 180일 한도"
         }
       ],
-      "analyzedAt": "2026-11-01T22:31:38.732Z"
+      "analyzedAt": "2026-12-02T15:51:08.218Z"
     },
     "한화 하얀미소플러스치아보험Ⅱ 무배당2604(연만기)": {
       "fullName": "한화 하얀미소플러스치아보험Ⅱ 무배당2604(연만기)",
@@ -2400,26 +2417,26 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/Plusteeth(2604)_03_1.pdf"
       },
       "coreBenefits": [
-        "치과 치료의 핵심인 치수치료 및 충전치료 보장",
-        "임플란트, 브릿지, 틀니 등 치아 보철치료비 보장",
-        "크라운 치료 및 치아 발치 치료 비용 보장",
-        "특정 치석제거(스케일링) 및 주요 치주질환 치료 보장"
+        "치아우식증(충치) 및 치주질환 등 치과 질환에 대한 전문적인 치료 보장",
+        "임플란트, 틀니, 브릿지 등 고비용이 발생하는 보철 치료비 보장",
+        "충전 치료, 크라운 치료 등 치아 보존을 위한 치료비 보장",
+        "스케일링, 치아 영상 진단 등 예방 및 진단 검사 관련 비용 보장"
       ],
-      "premiumRange": "연령 및 설계 조건에 따라 상이하나 예시 기준 월 5~7만원대 수준",
-      "recommendationFactor": "충치 및 잇몸질환 등 치아 관련 질환 발생 빈도가 높아 치료비 부담을 대비하고자 하는 모든 연령층",
+      "premiumRange": "상품요약서 예시 기준 월 5~7만원 수준",
+      "recommendationFactor": "치과 치료 비용 부담을 대비하고자 하는 사용자 및 치아 보철/보존 치료가 예상되는 사용자",
       "targetAge": {
         "minAge": 2,
         "maxAge": 75
       },
-      "renewalType": "혼합형",
+      "renewalType": "혼합형(1종 연만기형, 2종 연만기 갱신형)",
       "examinationType": "일반고지(건강체)",
       "simsaCriteria": "없음",
       "hasPremiumWaiver": false,
       "premiumWaiverCriteria": [],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타 사항에 따라 보험가입금액이 제한되거나 인수가 불가능할 수 있음.",
-        "치아 관련 진단, 치료, 투약, 입원, 수술 등의 과거 병력 여부에 따라 인수 심사가 결정됨.",
-        "최근 5년 이내 치아우식증, 치주질환, 임플란트, 크라운 등 치아 관련 병력은 가입 시 고지해야 함."
+        "피보험자의 직업/직무/기타사항으로 인해 보험가입금액이 제한되거나 인수가 불가능할 수 있음",
+        "최근 5년 이내 치과 관련 질병(충치, 치주질환, 임플란트 등)의 진단, 치료, 투약, 수술 이력 고지 필수",
+        "이륜자동차 운전 등 특정 위험 직무 종사 시 가입 제한 또는 할증될 수 있음"
       ],
       "coverageLimits": {
         "generalCancer": "없음",
@@ -2437,51 +2454,38 @@
         "premiumIndexKrw": 60000
       },
       "underwritingRules": {
-        "eligibility": "치아 관련 보장을 필요로 하는 만 2세부터 75세까지 가입 가능하며, 고지사항 준수 시 가입 가능",
+        "eligibility": "만 2세부터 최대 75세까지 가입 가능하며, 가입 시 과거 5년 이내 치과 치료 이력에 대한 알릴 의무를 준수해야 함",
         "waiverOfPremium": []
       },
       "coverages": [
         {
           "coverageId": "cov-dental-prosthetic",
-          "name": "영구치보철치료비Ⅲ",
+          "name": "영구치보철치료비",
           "targetDiseases": [
             "K00-K08"
           ],
           "maxLimitByAge": {
-            "0-40": 2000000,
+            "0-40": 1000000,
             "41-60": 1000000,
-            "61-90": 500000
+            "61-90": 1000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 2년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 질병 시 가입 후 2년 미만 50% 감액"
         },
         {
           "coverageId": "cov-dental-conservative",
-          "name": "영구치보존치료비(크라운무제한)",
+          "name": "영구치보존치료비",
           "targetDiseases": [
             "K00-K08"
           ],
           "maxLimitByAge": {
-            "0-40": 500000,
+            "0-40": 200000,
             "41-60": 200000,
-            "61-90": 100000
+            "61-90": 200000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
-        },
-        {
-          "coverageId": "cov-dental-scaling",
-          "name": "특정치석제거(스케일링)치료비",
-          "targetDiseases": [
-            "K00-K08"
-          ],
-          "maxLimitByAge": {
-            "0-40": 50000,
-            "41-60": 20000,
-            "61-90": 10000
-          },
-          "deductibleAndReduction": "90일 면책기간 적용"
+          "deductibleAndReduction": "90일 면책기간 적용, 질병 시 가입 후 1년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T22:33:43.696Z"
+      "analyzedAt": "2026-12-02T15:53:23.925Z"
     },
     "한화 하얀미소플러스치아보험Ⅱ 무배당2604(연만기갱신형)": {
       "fullName": "한화 하얀미소플러스치아보험Ⅱ 무배당2604(연만기갱신형)",
@@ -2495,16 +2499,16 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/Plusteeth(2604)_03_2.pdf"
       },
       "coreBenefits": [
-        "영구치 보철치료(틀니, 브릿지, 임플란트) 보장",
-        "영구치 보존치료(크라운, 충전) 보장",
-        "영구치 치수치료(신경치료) 보장",
-        "특정 임플란트 치조골 이식술 치료비 보장"
+        "치과 치료의 핵심인 충전치료 및 크라운치료를 보장",
+        "임플란트, 틀니, 브릿지 등 보철치료비 집중 보장",
+        "발치치료 및 치주질환 치료 등 일상적인 치과 진료비 지원",
+        "상해로 인한 치아 손상 시 보철치료 및 보존치료 보장"
       ],
-      "premiumRange": "5~7만원 수준",
-      "recommendationFactor": "다양한 치과치료에 대한 보장이 필요한 고객에게 추천합니다.",
+      "premiumRange": "5~7만원대 수준",
+      "recommendationFactor": "충치 및 치주질환 등 치아 건강 관리가 필요한 성인 및 고령층",
       "targetAge": {
         "minAge": 2,
-        "maxAge": 80
+        "maxAge": 75
       },
       "renewalType": "갱신형",
       "examinationType": "일반고지",
@@ -2512,9 +2516,9 @@
       "hasPremiumWaiver": false,
       "premiumWaiverCriteria": [],
       "underwritingNotes": [
-        "가입자의 가입나이, 건강상태, 직무 등에 따라 보험가입금액이 제한되거나 가입이 불가능할 수 있습니다.",
-        "과거 질병 치료사실 등을 회사에 알리지 않을 경우 보험금 지급이 제한될 수 있습니다.",
-        "직업, 직무 또는 동호회 활동목적으로 특정 위험 행위를 하는 경우 상해 관련 보험금 지급이 제한될 수 있습니다."
+        "피보험자의 직업, 직무 및 기타 사항에 따라 보험가입금액 제한 또는 인수가 불가능할 수 있음",
+        "건강진단 결과에 따라 가입이 제한되거나 요구될 수 있음",
+        "최근 5년 이내 치아 관련 질환(충치, 치주질환, 임플란트 등) 치료 및 투약 이력 확인 필요"
       ],
       "coverageLimits": {
         "generalCancer": "없음",
@@ -2526,70 +2530,46 @@
       "productMetadata": {
         "targetGender": "M/F",
         "minAge": 2,
-        "maxAge": 80,
+        "maxAge": 75,
         "isRenewal": true,
         "isSimpleScreening": false,
-        "premiumIndexKrw": 50000
+        "premiumIndexKrw": 60000
       },
       "underwritingRules": {
-        "eligibility": "회사가 정하는 기준에 따라 가입나이 및 건강상태, 직무 등에 따라 보험가입금액이 제한되거나 가입이 불가능할 수 있습니다.",
+        "eligibility": "피보험자의 직업, 직무 및 건강 상태에 따라 인수 심사 진행",
         "waiverOfPremium": []
       },
       "coverages": [
         {
-          "coverageId": "cov-dental-prosthetic",
-          "name": "영구치보철치료비",
+          "coverageId": "cov-dental-conservative",
+          "name": "영구치보존치료비(크라운무제한)",
           "targetDiseases": [
-            "K00-K08"
-          ],
-          "maxLimitByAge": {
-            "0-40": 2000000,
-            "41-60": 2000000,
-            "61-90": 2000000
-          },
-          "deductibleAndReduction": "질병 시 90일 면책기간 적용, 2년 미만 50% 감액"
-        },
-        {
-          "coverageId": "cov-dental-restorative",
-          "name": "영구치보존치료비",
-          "targetDiseases": [
-            "K00-K08"
+            "K02",
+            "K05"
           ],
           "maxLimitByAge": {
             "0-40": 200000,
             "41-60": 200000,
             "61-90": 200000
           },
-          "deductibleAndReduction": "질병 시 90일 면책기간 적용, 1년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
         },
         {
-          "coverageId": "cov-dental-pulp",
-          "name": "치수치료비",
+          "coverageId": "cov-dental-prosthetic",
+          "name": "영구치보철치료비Ⅲ(무제한)",
           "targetDiseases": [
-            "K00-K08"
-          ],
-          "maxLimitByAge": {
-            "0-40": 30000,
-            "41-60": 30000,
-            "61-90": 30000
-          },
-          "deductibleAndReduction": "질병 시 90일 면책기간 적용, 1년 미만 50% 감액"
-        },
-        {
-          "coverageId": "cov-dental-bone-graft-implant",
-          "name": "특정 임플란트 치조골 이식술 치료비",
-          "targetDiseases": [
-            "K00-K08"
+            "K02",
+            "K05"
           ],
           "maxLimitByAge": {
             "0-40": 1000000,
             "41-60": 1000000,
             "61-90": 1000000
           },
-          "deductibleAndReduction": "질병 시 90일 면책기간 적용, 2년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 2년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T22:37:24.412Z"
+      "analyzedAt": "2026-12-02T15:55:33.071Z"
     },
     "한화 한아름 실속 건강보험(연만기 갱신형) 무배당(간편고지형)": {
       "fullName": "한화 한아름 실속 건강보험(연만기 갱신형) 무배당(간편고지형)",
@@ -2603,13 +2583,13 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_thehan_5th_03_2.pdf"
       },
       "coreBenefits": [
-        "암, 뇌질환, 심장질환 등 주요 3대 질병에 대한 진단비 및 수술비 보장",
-        "입원 시 간병인 지원 서비스 비용 보장으로 입원비 부담 경감",
-        "유병력자 및 고령자를 위한 간편심사제도 운영",
-        "갱신을 통해 최대 100세까지 보장 가능"
+        "암, 뇌혈관질환, 허혈성심장질환 등 주요 3대 질병 진단비를 100세까지 보장",
+        "입원 시 간병인 또는 간호간병통합서비스를 통해 간병비 부담 완화",
+        "표적항암약물허가치료 및 항암방사선/약물치료 등 최신 암 치료 보장",
+        "무사고 시 보험료 할인 혜택 제공 및 전자적 안내 동의 시 할인 적용"
       ],
-      "premiumRange": "7,859원 수준 (40세 남자 기준 예시)",
-      "recommendationFactor": "일반 심사보험 가입이 어려운 유병력자 또는 고령자에게 적합한 간편심사 건강보험",
+      "premiumRange": "월 7,859원 수준 (기준 가입자 기준 예시)",
+      "recommendationFactor": "유병력자 및 고령자도 간편 심사를 통해 가입이 가능한 건강보험을 찾는 분",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
@@ -2619,20 +2599,22 @@
       "simsaCriteria": "3.2.5, 3.5.5, 3.10.5",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "상해 80% 이상 후유장해 발생 시",
-        "질병 80% 이상 후유장해 발생 시"
+        "암 진단 시",
+        "상해/질병 80% 이상 후유장해 발생 시",
+        "뇌졸중 진단 시",
+        "급성심근경색증 진단 시"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타 사항에 따라 보험가입금액이 제한되거나 인수가 불가능할 수 있음.",
-        "일부 담보의 경우 건강진단 결과를 요구할 수 있음.",
-        "갱신형 보장의 경우 면책/감액은 최초 계약에 대해서만 적용됨."
+        "피보험자의 직업, 직무, 기타사항에 따라 보험가입금액이 제한되거나 인수가 불가능할 수 있음",
+        "가입 시 건강진단 결과에 따라 인수가 제한될 수 있음",
+        "간편고지 상품은 일반 표준체 보험 가입이 어려운 고객을 대상으로 운영됨"
       ],
       "coverageLimits": {
-        "generalCancer": "5,000만원",
-        "similarCancer": "1,000만원",
-        "cerebrovascular": "200만원",
-        "ischemicHeart": "200만원",
-        "caregiverExpenses": "일당 최대 7만원"
+        "generalCancer": "최대 5,000만원",
+        "similarCancer": "최대 1,000만원",
+        "cerebrovascular": "최대 200만원",
+        "ischemicHeart": "최대 200만원",
+        "caregiverExpenses": "일당 최대 180일 한도"
       },
       "productMetadata": {
         "targetGender": "M/F",
@@ -2643,10 +2625,12 @@
         "premiumIndexKrw": 7859
       },
       "underwritingRules": {
-        "eligibility": "간편고지 항목을 통과한 유병력자 및 고령자",
+        "eligibility": "최근 3개월 내 입원/수술 소견, 2~10년 내 입원/수술 및 중대질환 진단 이력이 없는 유병력자",
         "waiverOfPremium": [
-          "상해 80% 이상 후유장해",
-          "질병 80% 이상 후유장해"
+          "암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외) 진단",
+          "상해 또는 질병 80% 이상 후유장해",
+          "뇌졸중 진단",
+          "급성심근경색증 진단"
         ]
       },
       "coverages": [
@@ -2661,7 +2645,24 @@
             "41-60": 50000000,
             "61-90": 50000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 계약일로부터 1년 미만 50% 감액지급"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "C44",
+            "C73",
+            "D01",
+            "D09",
+            "D37-D48"
+          ],
+          "maxLimitByAge": {
+            "0-40": 10000000,
+            "41-60": 10000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 계약일로부터 1년 미만 50% 감액지급"
         },
         {
           "coverageId": "cov-cerebrovascular",
@@ -2674,7 +2675,7 @@
             "41-60": 2000000,
             "61-90": 2000000
           },
-          "deductibleAndReduction": "1년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 계약일로부터 1년 미만 50% 감액지급"
         },
         {
           "coverageId": "cov-ischemic-heart",
@@ -2687,10 +2688,10 @@
             "41-60": 2000000,
             "61-90": 2000000
           },
-          "deductibleAndReduction": "1년 미만 50% 감액"
+          "deductibleAndReduction": "90일 면책기간 적용, 계약일로부터 1년 미만 50% 감액지급"
         }
       ],
-      "analyzedAt": "2026-11-01T22:39:58.254Z"
+      "analyzedAt": "2026-12-02T15:58:01.863Z"
     },
     "한화 한아름 실속 건강보험(연만기 갱신형) 무배당(일반/건강고지형)": {
       "fullName": "한화 한아름 실속 건강보험(연만기 갱신형) 무배당(일반/건강고지형)",
@@ -2704,33 +2705,32 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/hw_thehan_5th_03_1.pdf"
       },
       "coreBenefits": [
-        "암, 뇌혈관질환, 허혈성심장질환 등 주요 질병 진단비 및 수술비 보장",
-        "입원 시 간병인 사용 비용 지원 및 일상생활 배상책임 보장",
-        "갱신을 통해 최대 100세까지 보장 유지 가능",
-        "건강상태 및 유병 여부에 따라 일반/건강고지형/간편고지형 선택 가능"
+        "암, 뇌혈관, 허혈성심장질환 등 3대 주요 질병에 대한 진단비 및 수술비 보장",
+        "표적항암약물허가치료, 카티(CAR-T) 등 최신 암 치료 기법 보장",
+        "간병인사용입원생활비 특약으로 입원 시 간병 부담 해소",
+        "무사고 시 갱신 시점 보험료 할인 혜택 제공"
       ],
-      "premiumRange": "7,859원~수만원대 수준 (가입담보와 설계 조건에 따라 상이)",
-      "recommendationFactor": "과거 질병 이력이 있어 일반 보험 가입이 어려운 유병력자 및 고령자 추천",
+      "premiumRange": "7,859원 수준 (40세 남자 기준 예시)",
+      "recommendationFactor": "암 및 심뇌혈관 질환에 대한 집중 보장이 필요하거나, 유병력자 및 고령자처럼 일반 심사 가입이 어려운 고객에게 추천",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
       "renewalType": "갱신형",
-      "examinationType": "일반고지(건강체) 또는 간편고지(유병자) 선택 가능",
-      "simsaCriteria": "3.2.5, 3.5.5, 3.10.5",
+      "examinationType": "일반고지(건강체) 및 간편고지(유병자)",
+      "simsaCriteria": "3.2.5, 3.5.5, 3.10.5, 3.10.5(고혈압 및 당뇨추가고지)",
       "hasPremiumWaiver": false,
       "premiumWaiverCriteria": [],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타사항으로 인해 보험가입금액이 제한되거나 인수가 불가능할 수 있음.",
-        "일부 담보의 경우 건강진단 결과를 요구할 수 있음.",
-        "최초 계약일로부터 1년 미만 시 진단비 50% 감액 지급 등 면책/감액 규정 적용."
+        "피보험자의 직업, 직무, 건강상태에 따라 가입금액이 제한되거나 인수가 거절될 수 있음.",
+        "일부 담보의 경우 건강진단 결과를 요구할 수 있음."
       ],
       "coverageLimits": {
-        "generalCancer": "최대 5,000만원",
-        "similarCancer": "최대 1,000만원",
-        "cerebrovascular": "최대 200만원",
-        "ischemicHeart": "최대 200만원",
-        "caregiverExpenses": "일당 최대 15만원"
+        "generalCancer": "100%",
+        "similarCancer": "100%",
+        "cerebrovascular": "100%",
+        "ischemicHeart": "100%",
+        "caregiverExpenses": "연간 180일 한도"
       },
       "productMetadata": {
         "targetGender": "M/F",
@@ -2741,22 +2741,38 @@
         "premiumIndexKrw": 7859
       },
       "underwritingRules": {
-        "eligibility": "15세부터 90세까지 가입 가능하며 유병력자도 간편고지를 통해 가입 가능함.",
+        "eligibility": "상해/질병 사망, 입원, 수술, 진단 등을 보장하며, 간편고지형은 유병력자도 가입 가능",
         "waiverOfPremium": []
       },
       "coverages": [
         {
           "coverageId": "cov-cancer-general",
-          "name": "암(유사암제외)진단비",
+          "name": "암(4대유사암제외)진단비",
           "targetDiseases": [
             "C00-C97"
           ],
           "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 50000000,
-            "61-90": 50000000
+            "0-40": 100000000,
+            "41-60": 100000000,
+            "61-90": 100000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액 지급"
+          "deductibleAndReduction": "90일 면책, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-cancer-similar",
+          "name": "4대유사암진단비",
+          "targetDiseases": [
+            "D00-D09",
+            "D32",
+            "D33",
+            "D37-D48"
+          ],
+          "maxLimitByAge": {
+            "0-40": 100000000,
+            "41-60": 100000000,
+            "61-90": 100000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
         },
         {
           "coverageId": "cov-cerebrovascular",
@@ -2765,14 +2781,27 @@
             "I60-I69"
           ],
           "maxLimitByAge": {
-            "0-40": 2000000,
-            "41-60": 2000000,
-            "61-90": 2000000
+            "0-40": 100000000,
+            "41-60": 100000000,
+            "61-90": 100000000
           },
-          "deductibleAndReduction": "1년 미만 50% 감액 지급"
+          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
+        },
+        {
+          "coverageId": "cov-ischemic-heart",
+          "name": "허혈성심장질환진단비",
+          "targetDiseases": [
+            "I20-I25"
+          ],
+          "maxLimitByAge": {
+            "0-40": 100000000,
+            "41-60": 100000000,
+            "61-90": 100000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액"
         }
       ],
-      "analyzedAt": "2026-11-01T22:43:27.405Z"
+      "analyzedAt": "2026-12-02T16:00:31.836Z"
     },
     "한화간편실손의료보험(갱신형) 무배당2604": {
       "fullName": "한화간편실손의료보험(갱신형) 무배당2604",
@@ -2786,25 +2815,26 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/easy_medical(2604)_03.pdf"
       },
       "coreBenefits": [
-        "상해 입원 및 통원 의료비 실손 보장",
-        "질병 입원 및 통원 의료비 실손 보장",
-        "국민건강보험 본인부담금 및 비급여 의료비 보상"
+        "상해 입원 의료비 최대 5천만원 보장",
+        "상해 통원 의료비 방문 1회당 20만원 보장",
+        "질병 입원 의료비 최대 5천만원 보장",
+        "질병 통원 의료비 방문 1회당 20만원 보장"
       ],
-      "premiumRange": "3만원 수준",
-      "recommendationFactor": "기존 표준화 실손보험 가입이 어려운 유병력자 및 만성질환자 추천",
+      "premiumRange": "약 3만원 수준 (40세 남자 기준)",
+      "recommendationFactor": "기존 표준화 실손의료보험 가입이 어려운 유병력자 및 만성질환자",
       "targetAge": {
         "minAge": 5,
         "maxAge": 109
       },
       "renewalType": "갱신형",
       "examinationType": "간편고지(유병자)",
-      "simsaCriteria": "없음",
+      "simsaCriteria": "3.2.5",
       "hasPremiumWaiver": false,
       "premiumWaiverCriteria": [],
       "underwritingNotes": [
-        "이륜자동차 운전 중 사고는 보상하지 않음(특약 가입 시 가능)",
-        "도수치료·체외충격파·증식치료, 비급여 주사료, MRI/MRA 비급여 의료비는 보상 제외",
-        "유병력자 및 만성질환자를 대상으로 심사 절차를 간소화함"
+        "도수치료·체외충격파치료·증식치료, 비급여 주사료, MRI/MRA 촬영으로 인한 비급여 의료비는 보상하지 않음",
+        "처방조제비는 보상에서 제외됨",
+        "가입 연령, 건강상태, 직무 등에 따라 보험가입금액이 제한되거나 가입이 불가능할 수 있음"
       ],
       "coverageLimits": {
         "generalCancer": "없음",
@@ -2822,7 +2852,7 @@
         "premiumIndexKrw": 30567
       },
       "underwritingRules": {
-        "eligibility": "표준 실손보험 가입이 어려운 유병력자 및 만성질환자 가입 가능",
+        "eligibility": "유병력자 및 만성질환자도 가입 가능한 간편고지형 실손의료보험",
         "waiverOfPremium": []
       },
       "coverages": [
@@ -2833,24 +2863,9 @@
             "S00-T98"
           ],
           "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 50000000,
-            "61-90": 50000000
+            "0-109": 50000000
           },
-          "deductibleAndReduction": "10만원과 보장대상의료비의 30% 중 큰 금액 공제"
-        },
-        {
-          "coverageId": "cov-disease-inpatient",
-          "name": "실손의료비(질병입원형)",
-          "targetDiseases": [
-            "A00-R99"
-          ],
-          "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 50000000,
-            "61-90": 50000000
-          },
-          "deductibleAndReduction": "10만원과 보장대상의료비의 30% 중 큰 금액 공제"
+          "deductibleAndReduction": "보장대상의료비에서 10만원과 보장대상의료비의 30% 중 큰 금액 차감"
         },
         {
           "coverageId": "cov-injury-outpatient",
@@ -2859,11 +2874,20 @@
             "S00-T98"
           ],
           "maxLimitByAge": {
-            "0-40": 200000,
-            "41-60": 200000,
-            "61-90": 200000
+            "0-109": 200000
           },
-          "deductibleAndReduction": "2만원과 보장대상의료비의 30% 중 큰 금액 공제"
+          "deductibleAndReduction": "보장대상의료비에서 2만원과 보장대상의료비의 30% 중 큰 금액 차감"
+        },
+        {
+          "coverageId": "cov-disease-inpatient",
+          "name": "실손의료비(질병입원형)",
+          "targetDiseases": [
+            "A00-R99"
+          ],
+          "maxLimitByAge": {
+            "0-109": 50000000
+          },
+          "deductibleAndReduction": "보장대상의료비에서 10만원과 보장대상의료비의 30% 중 큰 금액 차감"
         },
         {
           "coverageId": "cov-disease-outpatient",
@@ -2872,14 +2896,12 @@
             "A00-R99"
           ],
           "maxLimitByAge": {
-            "0-40": 200000,
-            "41-60": 200000,
-            "61-90": 200000
+            "0-109": 200000
           },
-          "deductibleAndReduction": "2만원과 보장대상의료비의 30% 중 큰 금액 공제"
+          "deductibleAndReduction": "보장대상의료비에서 2만원과 보장대상의료비의 30% 중 큰 금액 차감"
         }
       ],
-      "analyzedAt": "2026-11-01T22:45:38.639Z"
+      "analyzedAt": "2026-12-02T16:02:37.114Z"
     },
     "한화노후실손의료보험(갱신형,재가입용) 무배당2604": {
       "fullName": "한화노후실손의료보험(갱신형,재가입용) 무배당2604",
@@ -2893,13 +2915,13 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/senior_medacal(2604)_03.pdf"
       },
       "coreBenefits": [
-        "국민건강보험 본인부담금과 비급여 의료비를 폭넓게 보장합니다.",
-        "상해 및 질병으로 인한 입원 및 통원 치료비를 실손 보상합니다.",
-        "상급병실료 차액 및 요양병원 의료비에 대한 특별약관을 제공합니다.",
-        "매년 갱신을 통해 3년 단위로 보장내용 변경이 가능합니다."
+        "국민건강보험 본인부담금과 비급여 의료비를 보장하는 노후실손의료비 단독 상품입니다.",
+        "상해형과 질병형 보장을 통해 입원 및 통원 치료 시 발생하는 실질적인 의료비 부담을 줄여줍니다.",
+        "갱신을 통해 최대 보험나이 110세까지 보장받을 수 있는 노후 대비 특화 보험입니다.",
+        "상급병실료 차액 및 요양병원 의료비 보장을 선택적으로 가입할 수 있습니다."
       ],
-      "premiumRange": "5만원 수준 (60세 남자 가입 기준)",
-      "recommendationFactor": "고령자 대상 실손의료비 보장 및 의료비 자기부담금 대비 합리적인 보험료를 원하는 경우",
+      "premiumRange": "약 5~6만원 수준 (예시 기준 55,083원)",
+      "recommendationFactor": "고령의 피보험자가 일반적인 실손의료비 대비 상대적으로 저렴한 보험료로 입원 및 통원 의료비를 실손 보장받고자 할 때 추천합니다.",
       "targetAge": {
         "minAge": 53,
         "maxAge": 109
@@ -2907,14 +2929,12 @@
       "renewalType": "갱신형",
       "examinationType": "일반고지(건강체)",
       "simsaCriteria": "없음",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "일부기간 납입면제(단기납입면제) 사유 발생 시 해당"
-      ],
+      "hasPremiumWaiver": false,
+      "premiumWaiverCriteria": [],
       "underwritingNotes": [
-        "피보험자의 직업 및 직무에 따라 가입금액이 제한되거나 인수가 불가능할 수 있음.",
-        "건강상태에 따라 건강진단 결과를 요구할 수 있음.",
-        "상급병실료차액 및 요양병원 의료비 특약은 상해형과 질병형을 동시에 가입한 경우에만 가입 가능."
+        "피보험자의 직업, 직무, 기타사항에 따라 가입금액이 제한되거나 인수가 불가능할 수 있습니다.",
+        "보험계약 당시 다른 실손의료보험계약이 체결되어 있는 경우 가입이 제한되거나 비례보상 처리됩니다.",
+        "피보험자가 연속하여 3개월 이상 해외 체류 시 보험료 납입중지 제도를 활용할 수 있습니다."
       ],
       "coverageLimits": {
         "generalCancer": "없음",
@@ -2932,58 +2952,58 @@
         "premiumIndexKrw": 55083
       },
       "underwritingRules": {
-        "eligibility": "53세부터 109세까지 가입 가능하며 건강상태 및 직업에 따른 인수 기준을 따름.",
-        "waiverOfPremium": [
-          "단기납입면제 사유 발생 시"
-        ]
+        "eligibility": "가입나이 범위 내에서 건강상태, 직무 등이 회사가 정한 기준에 적합해야 하며, 기존 실손보험 중복 가입 여부를 확인합니다.",
+        "waiverOfPremium": []
       },
       "coverages": [
         {
           "coverageId": "cov-injury-medical",
-          "name": "노후실손의료비(상해형)",
+          "name": "노후실손의료비(상해형)(갱신형)",
           "targetDiseases": [
             "S00-T98"
           ],
           "maxLimitByAge": {
             "53-109": 100000000
           },
-          "deductibleAndReduction": "입원당 30만원, 통원당 3만원 공제, 급여 80% 비급여 70% 보상"
+          "deductibleAndReduction": "입원당 30만원, 통원당 3만원 공제, 급여 80% 및 비급여 70% 보상"
         },
         {
           "coverageId": "cov-disease-medical",
-          "name": "노후실손의료비(질병형)",
+          "name": "노후실손의료비(질병형)(갱신형)",
           "targetDiseases": [
             "A00-R99"
           ],
           "maxLimitByAge": {
             "53-109": 100000000
           },
-          "deductibleAndReduction": "입원당 30만원, 통원당 3만원 공제, 급여 80% 비급여 70% 보상"
+          "deductibleAndReduction": "입원당 30만원, 통원당 3만원 공제, 급여 80% 및 비급여 70% 보상"
         },
         {
-          "coverageId": "cov-superior-room",
-          "name": "상급병실료차액 보장",
+          "coverageId": "cov-ward-difference",
+          "name": "상급병실료차액 보장(갱신형)",
           "targetDiseases": [
-            "A00-T98"
+            "A00-R99",
+            "S00-T98"
           ],
           "maxLimitByAge": {
             "53-109": 20000000
           },
-          "deductibleAndReduction": "실제 병실료 차액의 50% 보상 (1일 10만원 한도)"
+          "deductibleAndReduction": "실제 사용병실과 기준병실 차액의 50% 보상 (1일 10만원 한도)"
         },
         {
-          "coverageId": "cov-longterm-hospital",
-          "name": "요양병원 실손의료비 보장",
+          "coverageId": "cov-nursing-hospital",
+          "name": "요양병원 실손의료비 보장(갱신형)",
           "targetDiseases": [
-            "A00-T98"
+            "A00-R99",
+            "S00-T98"
           ],
           "maxLimitByAge": {
             "53-109": 50000000
           },
-          "deductibleAndReduction": "입원당 30만원, 통원당 3만원 공제, 급여 80% 비급여 50% 보상"
+          "deductibleAndReduction": "입원당 30만원, 통원당 3만원 공제, 급여 80% 및 비급여 50% 보상"
         }
       ],
-      "analyzedAt": "2026-11-01T22:48:08.122Z"
+      "analyzedAt": "2026-12-02T16:04:51.165Z"
     },
     "한화다이렉트실손의료보험(갱신형)(계약전환용)Ⅴ 무배당": {
       "fullName": "한화다이렉트실손의료보험(갱신형)(계약전환용)Ⅴ 무배당",
@@ -2997,13 +3017,13 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/directsilson_conver2605_03.pdf"
       },
       "coreBenefits": [
-        "국민건강보험법에서 정한 급여 의료비 중 본인부담금 보장",
-        "상해 및 질병으로 인한 통원 치료비 보장",
-        "특약 가입 시 중증 및 비중증 비급여 의료비 보장",
-        "재가입을 통해 100세까지 보장 가능"
+        "국민건강보험에서 보장하는 급여 의료비의 본인부담금을 보장합니다.",
+        "급여 의료비 외에 비급여 의료비를 특별약관 가입을 통해 보장합니다.",
+        "갱신을 통해 최대 100세까지 의료비 실손 보장이 가능합니다.",
+        "의료급여수급권자 및 미청구자 대상 할인 혜택을 제공합니다."
       ],
-      "premiumRange": "1만원대 수준 (40세 남성, 1년 만기 기준 약 15만원/년)",
-      "recommendationFactor": "기존 실손의료보험을 최신 상품으로 전환하고자 하는 가입자",
+      "premiumRange": "약 1만 3천원~6만 5천원 수준 (40세 남자 기준 예시)",
+      "recommendationFactor": "기존 실손보험을 유지 중이며, 계약전환을 통해 보험료 부담을 조정하거나 보장을 최신화하려는 사용자에게 추천합니다.",
       "targetAge": {
         "minAge": 19,
         "maxAge": 99
@@ -3013,98 +3033,12 @@
       "simsaCriteria": "없음",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "상해 또는 질병으로 인한 장해지급률 50% 이상 후유장해 발생 시"
+        "상해 또는 질병으로 인한 장해분류표상 80% 이상 후유장해 발생 시 납입면제 가능"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 건강상태에 따라 가입금액 제한 또는 인수가 불가능할 수 있음",
-        "특정 신체부위나 질병에 대한 보장제한부 인수 가능",
-        "이륜자동차 소유, 사용, 관리 시 이륜자동차 운전중상해 부담보 특별약관 부가 필요"
-      ],
-      "coverageLimits": {
-        "generalCancer": "없음",
-        "similarCancer": "없음",
-        "cerebrovascular": "없음",
-        "ischemicHeart": "없음",
-        "caregiverExpenses": "없음"
-      },
-      "productMetadata": {
-        "targetGender": "M/F",
-        "minAge": 19,
-        "maxAge": 99,
-        "isRenewal": true,
-        "isSimpleScreening": false,
-        "premiumIndexKrw": 12838
-      },
-      "underwritingRules": {
-        "eligibility": "실손의료비 보장이 부가된 유효한 당사 보험계약의 계약자가 실손의료보험 계약전환Ⅳ 특별약관에 따라 전환하는 경우 가입 가능",
-        "waiverOfPremium": [
-          "상해 또는 질병으로 인한 50% 이상의 후유장해"
-        ]
-      },
-      "coverages": [
-        {
-          "coverageId": "cov-injury-benefit",
-          "name": "기본형 상해급여 실손의료비",
-          "targetDiseases": [
-            "S00-T98"
-          ],
-          "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 50000000,
-            "61-90": 50000000
-          },
-          "deductibleAndReduction": "급여 본인부담금의 80% 보상 (연간 200만원 초과 시 초과분 보상)"
-        },
-        {
-          "coverageId": "cov-disease-benefit",
-          "name": "기본형 질병급여 실손의료비",
-          "targetDiseases": [
-            "A00-R99"
-          ],
-          "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 50000000,
-            "61-90": 50000000
-          },
-          "deductibleAndReduction": "급여 본인부담금의 80% 보상 (연간 200만원 초과 시 초과분 보상)"
-        }
-      ],
-      "analyzedAt": "2026-11-01T22:50:25.538Z"
-    },
-    "한화다이렉트실손의료보험(갱신형)Ⅴ 무배당": {
-      "fullName": "한화다이렉트실손의료보험(갱신형)Ⅴ 무배당",
-      "category": "상해/질병",
-      "status": "판매중",
-      "salesPeriod": "2026.05.06 ~ 현재",
-      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
-      "pdfUrls": {
-        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/directmedical2605_01.pdf",
-        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/directmedical2605_02.pdf",
-        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/directmedical2605_03.pdf"
-      },
-      "coreBenefits": [
-        "국민건강보험 본인부담금과 비급여 의료비를 합산하여 연간 5천만원 한도로 보장",
-        "입원과 통원을 합산한 보상금액을 계약자가 선택한 한도 내에서 보장",
-        "비급여 의료비는 별도의 특별약관 가입을 통해 보장",
-        "상해 또는 질병 치료 목적의 의료비 실손 보장"
-      ],
-      "premiumRange": "남자 40세 기준 월 15,954원 (5년 합산 총납입보험료 기준 예시)",
-      "recommendationFactor": "의료비 부담을 최소화하고자 하는 일반 대중 및 실손의료보험 가입이 필요한 모든 사용자",
-      "targetAge": {
-        "minAge": 19,
-        "maxAge": 99
-      },
-      "renewalType": "갱신형",
-      "examinationType": "일반고지(건강체)",
-      "simsaCriteria": "없음",
-      "hasPremiumWaiver": true,
-      "premiumWaiverCriteria": [
-        "상해 또는 질병으로 인한 보험금 지급사유 발생 시 일부기간 보험료 납입면제(단기납입면제)"
-      ],
-      "underwritingNotes": [
-        "피보험자의 직업, 직무, 기타사항으로 인해 가입금액이 제한되거나 인수가 불가능할 수 있음",
-        "경우에 따라 건강진단 결과를 요구할 수 있음",
-        "이륜자동차 소유, 사용, 관리 시 이륜자동차 운전중 상해 부담보 특별약관 부가 필요"
+        "피보험자의 직업, 직무, 건강진단 결과에 따라 가입금액이 제한되거나 인수가 불가능할 수 있음.",
+        "이륜자동차 소유, 사용, 관리 등 위험 정도가 회사가 정한 기준에 적합하지 않은 경우 인수 거절 가능.",
+        "특정 신체부위나 질병에 대한 보장제한부 인수 및 할증보험료 적용 가능."
       ],
       "coverageLimits": {
         "generalCancer": "없음",
@@ -3122,14 +3056,82 @@
         "premiumIndexKrw": 13000
       },
       "underwritingRules": {
-        "eligibility": "신규가입 시 19세~70세, 재가입 시 최고 99세까지 가입 가능",
+        "eligibility": "실손의료비 보장이 부가된 유효한 당사 보험계약 계약자로서 계약전환을 희망하는 자 (단, 노후실손 및 유병력자실손은 제외)",
         "waiverOfPremium": [
-          "단기납입면제 사유 발생 시 해당 기간 보험료 납입면제"
+          "장해분류표상 80% 이상 후유장해"
         ]
       },
       "coverages": [
         {
-          "coverageId": "cov-injury-medical-basic",
+          "coverageId": "cov-medical-basic",
+          "name": "기본형 실손의료비",
+          "targetDiseases": [
+            "A00-Z99"
+          ],
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 50000000,
+            "61-90": 50000000
+          },
+          "deductibleAndReduction": "면책기간 없음, 통원 1회당 1~2만원 공제 및 보장대상 의료비의 20% 공제(큰 금액 적용)"
+        }
+      ],
+      "analyzedAt": "2026-12-02T16:07:06.708Z"
+    },
+    "한화다이렉트실손의료보험(갱신형)Ⅴ 무배당": {
+      "fullName": "한화다이렉트실손의료보험(갱신형)Ⅴ 무배당",
+      "category": "상해/질병",
+      "status": "판매중",
+      "salesPeriod": "2026.05.06 ~ 현재",
+      "productUrl": "https://www.hwgeneralins.com/notice/ir/product-ing01.do",
+      "pdfUrls": {
+        "summary": "https://www.hwgeneralins.com/upload/hmpag_upload/product/directmedical2605_01.pdf",
+        "method": "https://www.hwgeneralins.com/upload/hmpag_upload/product/directmedical2605_02.pdf",
+        "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/directmedical2605_03.pdf"
+      },
+      "coreBenefits": [
+        "국민건강보험법에서 정한 급여 의료비의 본인부담금 보장",
+        "실손의료보험 특별약관 가입 시 비급여 의료비 보장",
+        "상해 및 질병으로 인한 입원 및 통원 의료비 실손 보장",
+        "산정특례 대상 질환에 대한 비급여 치료 보장"
+      ],
+      "premiumRange": "남자 40세 월납 기준 5년 차 약 51,980원",
+      "recommendationFactor": "의료비 부담을 줄이고자 하는 모든 연령층 및 개인실손 미가입자",
+      "targetAge": {
+        "minAge": 19,
+        "maxAge": 99
+      },
+      "renewalType": "갱신형",
+      "examinationType": "일반고지(건강체)",
+      "simsaCriteria": "없음",
+      "hasPremiumWaiver": false,
+      "premiumWaiverCriteria": [],
+      "underwritingNotes": [
+        "피보험자의 직업, 직무, 기타사항에 따라 가입금액 제한 또는 인수 거절 가능",
+        "상해 또는 질병 상태에 따라 건강진단 결과 요구 가능"
+      ],
+      "coverageLimits": {
+        "generalCancer": "없음",
+        "similarCancer": "없음",
+        "cerebrovascular": "없음",
+        "ischemicHeart": "없음",
+        "caregiverExpenses": "없음"
+      },
+      "productMetadata": {
+        "targetGender": "M/F",
+        "minAge": 19,
+        "maxAge": 99,
+        "isRenewal": true,
+        "isSimpleScreening": false,
+        "premiumIndexKrw": 52000
+      },
+      "underwritingRules": {
+        "eligibility": "19세부터 99세까지 가입 가능하며 건강상태 및 직무에 따라 인수 심사가 진행됨.",
+        "waiverOfPremium": []
+      },
+      "coverages": [
+        {
+          "coverageId": "cov-injury-medical-benefits",
           "name": "기본형 실손의료비(상해급여)",
           "targetDiseases": [
             "S00-T98"
@@ -3139,10 +3141,10 @@
             "41-60": 50000000,
             "61-90": 50000000
           },
-          "deductibleAndReduction": "연간 보험가입금액 한도 내 보상, 통원 1회당 20만원 한도"
+          "deductibleAndReduction": "면책기간 없음, 연간 최대 5천만원 한도"
         },
         {
-          "coverageId": "cov-disease-medical-basic",
+          "coverageId": "cov-disease-medical-benefits",
           "name": "기본형 실손의료비(질병급여)",
           "targetDiseases": [
             "A00-R99"
@@ -3152,10 +3154,10 @@
             "41-60": 50000000,
             "61-90": 50000000
           },
-          "deductibleAndReduction": "연간 보험가입금액 한도 내 보상, 통원 1회당 20만원 한도"
+          "deductibleAndReduction": "면책기간 없음, 연간 최대 5천만원 한도"
         }
       ],
-      "analyzedAt": "2026-11-01T22:52:36.232Z"
+      "analyzedAt": "2026-12-02T16:09:25.022Z"
     },
     "한화실손의료보험(갱신형)(계약전환용)Ⅴ 무배당": {
       "fullName": "한화실손의료보험(갱신형)(계약전환용)Ⅴ 무배당",
@@ -3169,13 +3171,12 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/silson_conver(2605)_03.pdf"
       },
       "coreBenefits": [
-        "국민건강보험에서 보장하는 급여 의료비 중 본인부담금을 보장합니다.",
-        "특약 가입 시 비급여 의료비(상해, 질병)를 보장합니다.",
-        "갱신을 통해 최대 100세(혹은 중지 전 계약의 최대 보장 나이)까지 보장을 연장할 수 있습니다.",
-        "산정특례 대상 질환에 대한 비급여 치료를 보장합니다."
+        "국민건강보험 본인부담금과 비급여 의료비를 보장합니다.",
+        "갱신을 통해 최대 100세까지 보장이 가능합니다.",
+        "상해와 질병에 따른 급여 및 비급여 의료비를 폭넓게 보장합니다."
       ],
-      "premiumRange": "1만원대~5만원대 수준 (40세 남성 기준 예시)",
-      "recommendationFactor": "기존에 당사 실손의료보험을 가입하고 있는 계약자가 보장 내용 변경주기에 따라 갱신 및 전환을 희망하는 경우에 적합합니다.",
+      "premiumRange": "약 1.5만원 ~ 8만원대 수준 (가입 조건 및 연령에 따라 상이)",
+      "recommendationFactor": "기존 실손의료보험을 최신 규정에 맞춰 계약 전환하고자 하는 개인 및 단체보험 가입자에게 추천합니다.",
       "targetAge": {
         "minAge": 0,
         "maxAge": 99
@@ -3185,13 +3186,13 @@
       "simsaCriteria": "없음",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "장해분류표에서 정한 장해지급률 80% 이상에 해당하는 후유장해 발생 시",
-        "상해 또는 질병으로 인한 납입면제 사유 발생 시(상세 내용은 해당 특약 규정에 따름)"
+        "상해 또는 질병으로 인한 장해지급률 80% 이상 발생 시",
+        "해당 계약의 전체 또는 일부 보험료 납입면제 사유 발생 시"
       ],
       "underwritingNotes": [
-        "이 상품은 노후실손의료보험 및 유병력자실손의료보험에서는 전환이 불가능합니다.",
-        "피보험자의 직업, 직무, 건강상태에 따라 가입이 제한되거나 건강진단 결과를 요구할 수 있습니다.",
-        "이륜자동차를 주기적으로 운전하는 경우 '이륜자동차 운전중상해 부담보 특별약관'을 부가해야 합니다."
+        "피보험자의 직업, 직무, 건강상태에 따라 가입금액이 제한되거나 인수가 불가능할 수 있음.",
+        "노후실손의료보험 및 유병력자실손의료보험은 전환이 불가능함.",
+        "할증위험률 적용 대상자(특별조건부 특약)는 보험료가 할증될 수 있음."
       ],
       "coverageLimits": {
         "generalCancer": "없음",
@@ -3206,31 +3207,19 @@
         "maxAge": 99,
         "isRenewal": true,
         "isSimpleScreening": false,
-        "premiumIndexKrw": 15000
+        "premiumIndexKrw": 50000
       },
       "underwritingRules": {
-        "eligibility": "유효한 당사 실손의료보험 계약자 또는 단체보험 피보험자 중 계약전환 특별약관 요건을 충족하는 자.",
+        "eligibility": "실손의료비 보장이 부가된 유효한 당사 계약의 계약자 또는 피보험자로서 계약전환 특별약관 요건을 충족하는 자.",
         "waiverOfPremium": [
-          "장해지급률 80% 이상 후유장해 발생 시"
+          "장해지급률 80% 이상 발생 시 납입면제",
+          "일부기간 납입면제(단기납입면제) 사유 발생 시"
         ]
       },
       "coverages": [
         {
-          "coverageId": "cov-medical-basic-injury",
-          "name": "기본형 실손의료비(상해급여)(갱신형)",
-          "targetDiseases": [
-            "S00-T98"
-          ],
-          "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 50000000,
-            "61-90": 50000000
-          },
-          "deductibleAndReduction": "급여 본인부담금의 80% 보상 (연간 200만원 초과시 초과분 보상)"
-        },
-        {
-          "coverageId": "cov-medical-basic-disease",
-          "name": "기본형 실손의료비(질병급여)(갱신형)",
+          "coverageId": "cov-medical-basic",
+          "name": "기본형 실손의료비(상해/질병 급여형)",
           "targetDiseases": [
             "A00-R99"
           ],
@@ -3239,10 +3228,36 @@
             "41-60": 50000000,
             "61-90": 50000000
           },
-          "deductibleAndReduction": "급여 본인부담금의 80% 보상 (연간 200만원 초과시 초과분 보상)"
+          "deductibleAndReduction": "연간 보험가입금액 한도 내 보상 (통원 회당 최대 20만원 한도)"
+        },
+        {
+          "coverageId": "cov-medical-special1",
+          "name": "특약형1 실손의료비(중증비급여)",
+          "targetDiseases": [
+            "A00-R99"
+          ],
+          "maxLimitByAge": {
+            "0-40": 50000000,
+            "41-60": 50000000,
+            "61-90": 50000000
+          },
+          "deductibleAndReduction": "연간 보험가입금액 한도 내 보상 (통원 회당 최대 20만원 한도)"
+        },
+        {
+          "coverageId": "cov-medical-special2",
+          "name": "특약형2 실손의료비(비중증비급여)",
+          "targetDiseases": [
+            "A00-R99"
+          ],
+          "maxLimitByAge": {
+            "0-40": 10000000,
+            "41-60": 10000000,
+            "61-90": 10000000
+          },
+          "deductibleAndReduction": "연간 보험가입금액 한도 내 보상 (통원 일당 최대 20만원 한도)"
         }
       ],
-      "analyzedAt": "2026-11-01T22:54:56.170Z"
+      "analyzedAt": "2026-12-02T16:11:41.747Z"
     },
     "한화실손의료보험(갱신형)Ⅴ 무배당": {
       "fullName": "한화실손의료보험(갱신형)Ⅴ 무배당",
@@ -3256,13 +3271,12 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/medical(2605)_03.pdf"
       },
       "coreBenefits": [
-        "국민건강보험법 및 의료급여법에 따른 급여 본인부담금과 비급여 의료비를 보장",
-        "상해 및 질병으로 인한 입원/통원 치료비 실손 보장",
-        "특약 가입 시 근골격계 질환, 비급여 주사료, MRI/MRA 등 비급여 의료비 추가 보장",
-        "만기 후 재가입을 통해 최대 100세까지 의료비 보장 유지 가능"
+        "국민건강보험에서 보장하는 급여 의료비 중 본인부담금과 비급여 의료비를 보장합니다.",
+        "상해 및 질병으로 인한 입원과 통원 치료비를 연간 5천만원 한도 내에서 실손 보상합니다.",
+        "특약 가입 시 근골격계 치료, 비급여 주사료, MRI/MRA 등 비급여 항목을 추가 보장합니다."
       ],
-      "premiumRange": "1만원대~2만원대 수준",
-      "recommendationFactor": "급여 및 비급여 의료비에 대한 실질적인 보장이 필요한 전 연령층에게 적합한 실손보험 상품",
+      "premiumRange": "태아부터 노년층까지 연령과 위험률에 따라 매년 갱신되며 변동됩니다.",
+      "recommendationFactor": "의료비 부담을 최소화하고자 하는 가입자 및 매년 실손 보험료를 갱신하며 보장을 유지하려는 사용자에게 추천합니다.",
       "targetAge": {
         "minAge": 0,
         "maxAge": 99
@@ -3273,9 +3287,9 @@
       "hasPremiumWaiver": false,
       "premiumWaiverCriteria": [],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 건강상태에 따라 가입금액 제한 또는 인수가 불가능할 수 있음",
-        "특정 신체부위나 질병에 대하여 보장제한부 인수 특별약관이 적용될 수 있음",
-        "이륜자동차 운전 등 상해 위험이 높은 경우 별도 부담보 특별약관 부가 필요"
+        "피보험자의 직업, 직무, 건강상태에 따라 가입금액 제한 또는 인수가 불가능할 수 있습니다.",
+        "특정 신체부위나 질병에 대하여 보장을 제한하는 조건부 인수가 적용될 수 있습니다.",
+        "이륜자동차를 주기적으로 운전하는 경우 이륜자동차 운전중 상해 부담보 특별약관을 부가해야 합니다."
       ],
       "coverageLimits": {
         "generalCancer": "없음",
@@ -3293,45 +3307,38 @@
         "premiumIndexKrw": 165684
       },
       "underwritingRules": {
-        "eligibility": "피보험자의 직업, 직무, 건강상태 및 과거 병력에 따른 인수 기준에 적합한 경우 가입 가능",
+        "eligibility": "피보험자의 직업, 직무, 건강상태에 따라 가입금액이 제한되거나 인수가 불가능할 수 있음.",
         "waiverOfPremium": []
       },
       "coverages": [
         {
-          "coverageId": "cov-basic-benefit",
-          "name": "기본형 실손의료비(갱신형)",
+          "coverageId": "cov-injury-medical",
+          "name": "기본형 실손의료비(상해급여)",
           "targetDiseases": [
-            "A00-T98"
+            "S00-T98"
           ],
           "maxLimitByAge": {
-            "0-99": 50000000
+            "0-40": 50000000,
+            "41-60": 50000000,
+            "61-90": 50000000
           },
-          "deductibleAndReduction": "연간 보험가입금액 한도 내 보상(통원 1회당 최대 20만원)"
+          "deductibleAndReduction": "면책기간 없음, 통원시 급여 본인부담금 공제(1~2만원)"
         },
         {
-          "coverageId": "cov-special-nonbenefit-1",
-          "name": "특약형1(중증 비급여) 실손의료비(갱신형)",
+          "coverageId": "cov-disease-medical",
+          "name": "기본형 실손의료비(질병급여)",
           "targetDiseases": [
-            "A00-T98"
+            "A00-R99"
           ],
           "maxLimitByAge": {
-            "0-99": 50000000
+            "0-40": 50000000,
+            "41-60": 50000000,
+            "61-90": 50000000
           },
-          "deductibleAndReduction": "비급여 의료비의 70% 보상(3대 비급여 제외)"
-        },
-        {
-          "coverageId": "cov-special-nonbenefit-2",
-          "name": "특약형2(비중증 비급여) 실손의료비(갱신형)",
-          "targetDiseases": [
-            "A00-T98"
-          ],
-          "maxLimitByAge": {
-            "0-99": 10000000
-          },
-          "deductibleAndReduction": "비급여 의료비의 50% 보상"
+          "deductibleAndReduction": "면책기간 없음, 통원시 급여 본인부담금 공제(1~2만원)"
         }
       ],
-      "analyzedAt": "2026-11-01T22:57:15.009Z"
+      "analyzedAt": "2026-12-02T16:13:55.624Z"
     },
     "한화 100세 암치료보장보험 무배당2604": {
       "fullName": "한화 100세 암치료보장보험 무배당2604",
@@ -3345,32 +3352,32 @@
         "terms": "https://www.hwgeneralins.com/upload/hmpag_upload/product/100cancer(2604)_03.pdf"
       },
       "coreBenefits": [
-        "암(유사암 제외) 진단 시 가입금액 지급",
-        "암 진단 후 항암방사선, 항암약물, 수술 등 특정치료비 보장",
-        "표적항암약물허가치료 및 카티(CAR-T) 항암약물허가치료 보장",
-        "암으로 인한 요양병원 및 상급종합병원 입원비 및 통원비 보장"
+        "암 진단 시 암 진단비를 지급하며, 진단 후 암 치료비(항암 방사선/약물 치료 등)를 보장합니다.",
+        "표적항암약물허가치료 및 카티(CAR-T) 항암약물허가치료와 같은 최신 항암 치료를 지원합니다.",
+        "암 직접치료 입원비, 요양병원 입원비, 상급종합병원 통원비 등 입원/통원 치료 보장을 강화하였습니다.",
+        "암 진단 확정 시 보장보험료 납입면제 및 적립보험료 납입 중지 기능을 제공합니다."
       ],
-      "premiumRange": "40세 남자 기준 약 2~5만원대 (가입 담보 설정에 따라 상이)",
-      "recommendationFactor": "암 진단비뿐만 아니라 암 치료 과정에서 발생하는 고액 치료비(표적항암제, 신의료기술 등)까지 종합적으로 대비하고자 하는 분",
+      "premiumRange": "상품요약서 상 40세 남자 기준 1종 약 5만원 수준, 2종 약 2.1만원 수준",
+      "recommendationFactor": "일상적인 암 예방 및 보장뿐만 아니라, 표적항암제 등 고액 암 치료비가 걱정되는 사용자에게 적합합니다.",
       "targetAge": {
         "minAge": 15,
         "maxAge": 90
       },
-      "renewalType": "갱신형",
+      "renewalType": "혼합형",
       "examinationType": "일반고지(건강체) 및 간편고지(유병자)",
-      "simsaCriteria": "3.N.5, 3.5.5, 3.10.5 등 다양함",
+      "simsaCriteria": "3.N.5, 3.5.5, 3.10.5, 3.1.1 등 다양한 고지유형 운영",
       "hasPremiumWaiver": true,
       "premiumWaiverCriteria": [
-        "암 진단 시 (기타피부암, 갑상선암, 제자리암, 경계성종양 제외)"
+        "납입면제보장개시일 이후 암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)으로 진단확정된 경우"
       ],
       "underwritingNotes": [
-        "피보험자의 직업, 직무, 건강상태에 따라 가입금액 제한 또는 인수가 거절될 수 있음.",
-        "일부 담보는 건강검진 결과 제출을 요구할 수 있음.",
-        "갱신형 계약으로 갱신 시점에 나이 증가 및 기초율 변동에 따라 보험료가 인상될 수 있음."
+        "피보험자의 직업, 직무, 기타 사항에 따라 보험가입금액이 제한되거나 인수가 불가능할 수 있음.",
+        "일부 상품은 건강등급, 가입나이, 과거 병력 등에 따라 가입이 제한되거나 할증될 수 있음.",
+        "이륜자동차 운전 등 특정 위험 직무 종사 시 별도의 부담보 특별약관 적용 필요."
       ],
       "coverageLimits": {
-        "generalCancer": "통상 1,000만원~5,000만원 (가입 시점 및 인수 조건에 따라 상이)",
-        "similarCancer": "최대 200만원 (세부보장별)",
+        "generalCancer": "1,000만원",
+        "similarCancer": "200만원",
         "cerebrovascular": "없음",
         "ischemicHeart": "없음",
         "caregiverExpenses": "없음"
@@ -3381,12 +3388,12 @@
         "maxAge": 90,
         "isRenewal": true,
         "isSimpleScreening": true,
-        "premiumIndexKrw": 30000
+        "premiumIndexKrw": 50000
       },
       "underwritingRules": {
-        "eligibility": "15세부터 90세까지 가입 가능하며 직업 및 건강상태에 따라 제한이 있을 수 있음.",
+        "eligibility": "가입 시 피보험자의 직업, 직무 및 과거 병력에 따른 인수심사를 거쳐야 하며, 일부 유병력자 대상 간편고지 상품 운영.",
         "waiverOfPremium": [
-          "납입면제보장개시일 이후 암(기타피부암, 갑상선암, 제자리암, 경계성종양 제외)으로 진단 확정 시"
+          "납입면제보장개시일 이후 '암'으로 진단확정된 경우 ('기타피부암', '갑상선암', '제자리암', '경계성종양' 제외)"
         ]
       },
       "coverages": [
@@ -3397,28 +3404,27 @@
             "C00-C97"
           ],
           "maxLimitByAge": {
-            "0-40": 50000000,
-            "41-60": 30000000,
+            "0-40": 10000000,
+            "41-60": 10000000,
             "61-90": 10000000
           },
-          "deductibleAndReduction": "90일 면책기간 적용, 1년 미만 50% 감액 지급"
+          "deductibleAndReduction": "보장개시일은 계약일부터 90일이 지난 날의 다음날, 1년 미만 시 보험가입금액의 50% 지급"
         },
         {
           "coverageId": "cov-cancer-similar",
           "name": "4대유사암진단비",
           "targetDiseases": [
-            "D00-D09",
-            "D37-D48"
+            "D00-D09"
           ],
           "maxLimitByAge": {
             "0-40": 2000000,
             "41-60": 2000000,
             "61-90": 2000000
           },
-          "deductibleAndReduction": "면책기간 없음, 1년 미만 50% 감액 지급"
+          "deductibleAndReduction": "최초 1회 지급, 1년 미만 시 50% 감액 지급"
         }
       ],
-      "analyzedAt": "2026-11-01T22:59:30.780Z"
+      "analyzedAt": "2026-12-02T16:16:20.941Z"
     }
   }
 }
